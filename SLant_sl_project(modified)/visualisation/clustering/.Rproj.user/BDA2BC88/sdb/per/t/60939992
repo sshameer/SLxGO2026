@@ -1,0 +1,22 @@
+{
+    "collab_server" : "",
+    "contents" : "\nlibrary(ggplot2)\nlibrary(ggthemes)\nlibrary(igraph)\nlibrary(dplyr)\n\ndata_input_dir <- '/home/g/gb/gb293/phd/data/networks/input'\ndata_output_dir <- '/home/g/gb/gb293/phd/data/networks/output'\norganism_name = 'human'\n\n## Read interaction data\nprint('Reading data')\ninteractions_file = sprintf(\"%s/%s_interactions.csv\", data_output_dir, organism_name)\ndata <- read.csv(interactions_file, sep = ',', header=T, as.is=T)\n\ndata <- data[data$experimental > 800,]\ndata$gene1 <- gsub('9606.', \"\", data$gene1)\ndata$gene2 <- gsub('9606.', \"\", data$gene2)\ndata <- data[c('gene1', 'gene2')]\n# \n# # Removing Ubiquitin!\n# data <- data %>%\n#   filter(gene1 != 'ENSG00000150991', gene2 != 'ENSG00000150991')\n         \nprint('Building graph')\nnodes <- unique(c(data$gene1,  data$gene2))\n\ng <- graph_from_data_frame(d=data, vertices=nodes, directed=T)\ng <- simplify(g)\n\n# get the subgraph correspondent to just the giant component\ng.components <- clusters(g)\nix <- which.max(g.components$csize)\ng <- induced.subgraph(g, which(g.components$membership == ix))\n\nnodes = as.vector(V(g)$name)\n\nmember <- spinglass.community(g, spins=20)$membership\nnode_m <- data.frame(node=nodes,member)\n\n### Read SL data\nsl_file <- sprintf(\"%s/%s_ssl.csv\", data_input_dir, organism_name)\nsl <- read.csv(sl_file, header=T, as.is=T)\n\nnames(sl) <- c('gene1', 'gene2', 'sym1', 'sym2')\n\nsl <- sl %>%\n  filter(gene1 %in% nodes) %>%\n  filter(gene2 %in% nodes)\n\nshortest <- shortest.paths(g)\ndistances <- apply(sl, 1, function(x) {shortest[x['gene1'], x['gene2']]})\nsl$shortest_path <- distances\n\n sl <- merge(x=sl, y=node_m, by.x=\"gene1\", by.y=\"node\")\n sl <- merge(x=sl, y=node_m, by.x=\"gene2\", by.y=\"node\")\n sl <- sl %>%\n   mutate(g_interact=paste(member.x, '-', member.y, sep = \" \"))\n sl_ord <- within(sl,\n                    Position <- factor(g_interact,\n                                       levels=names(sort(table(g_interact),\n                                                         decreasing=TRUE))))\n ggplot(sl_ord) +\n   geom_histogram(aes(x=g_interact), stat='count', fill='cornflowerblue', alpha=0.5) +\n   theme_bw() +\n   xlab('Start and End Community') +\n   theme(axis.text.x = element_text(angle = 90, hjust = 1, size = 5))\n\n \nnon_sl_sample <- sample(as.vector(shortest), length(sl$shortest_path)*2)\n\nsl_path <- data.frame(path_len=as.vector(sl$shortest_path), sl=1)\nall_path <- data.frame(path_len=as.vector(non_sl_sample), sl=0)\npath_len_df <- rbind(sl_path, all_path)\n\nsl_path <- 0\nall_path <- 0\n\n\nt_t <-t.test(path_len ~ sl, data=path_len_df)\n\nggplot(path_len_df) + \n  aes(x=path_len, fill=factor(sl), colour=factor(sl)) +\n  geom_density(alpha=0.4, lwd=0.4, adjust=0.5, bw=1) +\n  annotate(\"text\", x=8, y=0.475, hjust=1, label=paste(\"p-value=\", format.pval(t_t$p.value))) +\n  xlab('Shortest Path Length') +\n  theme_bw()\n\n\n\n#### Save graph for ploting\n\nV(g)$group = member\nwrite_graph(graph=g, file='human_clustered.gml', format = c(\"gml\"))\n\n\n\n##############\n# Heavy lifting - - will be good for prediction later but not required now\n##############\n\n# node_df <- data.frame(nodes=nodes)\n# \n# node_df$member <- member\n# \n# expand.grid.df <- function(...) Reduce(function(...) merge(..., by=NULL), list(...))\n# exp_df <- expand.grid.df(node_df, node_df)\n# \n# exp_df <- exp_df %>%\n#   mutate(same=(nodes.x==nodes.y)) %>% \n#   filter(same == FALSE) \n\n\n\n# \n# # This makes things really large!\n# exp_df <- exp_df %>%\n#   mutate(interaction=paste(nodes.x, '-', nodes.y)) %>%\n#   mutate(interaction=paste(member.x, '-', member.y)) %>%\n#   \n#   \n# head(exp_df)\n#        \n       \n\n\n\n",
+    "created" : 1479379618460.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "2223006137",
+    "id" : "60939992",
+    "lastKnownWriteTime" : 1479901064,
+    "last_content_update" : 1479901064294,
+    "path" : "~/phd/projects/synthetic_lethal/slorth/visualisation/clustering/clustering.R",
+    "project_path" : "clustering.R",
+    "properties" : {
+        "docOutlineVisible" : "0",
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

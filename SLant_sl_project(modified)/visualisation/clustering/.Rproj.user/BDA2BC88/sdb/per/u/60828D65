@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "library(ggplot2)\nlibrary(ggthemes)\nlibrary(igraph)\nlibrary(dplyr)\n\ndata_input_dir <- '/home/g/gb/gb293/phd/data/networks/input'\ndata_output_dir <- '/home/g/gb/gb293/phd/data/networks/output'\norganism_name = 'human'\n\n## Read interaction data\nprint('Reading data')\ninteractions_file = sprintf(\"%s/%s_interactions.csv\", data_output_dir, organism_name)\ndata <- read.csv(interactions_file, sep = ',', header=T, as.is=T)\n\ndata <- data[data$experimental > 800,]\ndata$gene1 <- gsub('9606.', \"\", data$gene1)\ndata$gene2 <- gsub('9606.', \"\", data$gene2)\ndata <- data[c('gene1', 'gene2')]\n# \n# # Removing Ubiquitin!\n# data <- data %>%\n#   filter(gene1 != 'ENSG00000150991', gene2 != 'ENSG00000150991')\n\nprint('Building graph')\nnodes <- unique(c(data$gene1,  data$gene2))\n\ng <- graph_from_data_frame(d=data, vertices=nodes, directed=T)\ng <- simplify(g)\n\n# get the subgraph correspondent to just the giant component\n# g.components <- clusters(g)\n# ix <- which.max(g.components$csize)\n# g <- induced.subgraph(g, which(g.components$membership == ix))\n\nexpression_file = sprintf(\"%s/sometimes_ENSG.csv\", data_input_dir)\nexpression <- read.csv(expression_file, sep = ',', header=T, as.is=T)\n\nnode_express <- data.frame(node=unlist(V(g)$name))\nnode_express <- merge(node_express, expression, by.x='node', by.y='X', all.x=T)\nnode_express[is.na(node_express)] <- 0\n\nV(g)$brain_exp <- node_express$brain\nV(g)$cervix_exp <- node_express$cervix\nV(g)$breast_exp <- node_express$breast\n\nwrite_graph(graph=g, file='human_express.gml', format = c(\"gml\"))\n\n\n",
+    "created" : 1480584733043.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "2393918735",
+    "id" : "60828D65",
+    "lastKnownWriteTime" : 4,
+    "last_content_update" : 1480590707190,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled2"
+    },
+    "relative_order" : 4,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

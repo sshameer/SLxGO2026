@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="744.09448819"
+   height="1052.3622047"
+   id="svg3272"
+   version="1.1"
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="New document 2">
+  <defs
+     id="defs3274">
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4357-16-9-63"
+       id="radialGradient6243-5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.5449591,0,0,1.5449591,-179.00659,-695.82803)"
+       spreadMethod="reflect"
+       cx="558.5"
+       cy="176.86218"
+       fx="558.5"
+       fy="176.86218"
+       r="36" />
+    <linearGradient
+       id="linearGradient4357-16-9-63">
+      <stop
+         style="stop-color:#e3cece;stop-opacity:1;"
+         offset="0"
+         id="stop4361-2-1-6" />
+      <stop
+         id="stop4365-24-0-75"
+         offset="1"
+         style="stop-color:#e39696;stop-opacity:0.80821919;" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4357-16-9-4"
+       id="radialGradient6243-64"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.5449591,0,0,1.5449591,-179.00659,-595.40324)"
+       spreadMethod="reflect"
+       cx="558.5"
+       cy="176.86218"
+       fx="558.5"
+       fy="176.86218"
+       r="36" />
+    <linearGradient
+       id="linearGradient4357-16-9-4">
+      <stop
+         style="stop-color:#e3cece;stop-opacity:1;"
+         offset="0"
+         id="stop4361-2-1-8" />
+      <stop
+         id="stop4365-24-0-1"
+         offset="1"
+         style="stop-color:#e39696;stop-opacity:0.80821919;" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4357-16-9"
+       id="radialGradient6243"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.5449591,0,0,1.5449591,-179.0066,-494.97835)"
+       spreadMethod="reflect"
+       cx="558.5"
+       cy="176.86218"
+       fx="558.5"
+       fy="176.86218"
+       r="36" />
+    <linearGradient
+       id="linearGradient4357-16-9">
+      <stop
+         style="stop-color:#e3cece;stop-opacity:1;"
+         offset="0"
+         id="stop4361-2-1" />
+      <stop
+         id="stop4365-24-0"
+         offset="1"
+         style="stop-color:#e39696;stop-opacity:0.80821919;" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4357-16-9-9"
+       id="radialGradient6919"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.5449591,0,0,1.5449591,113.4459,-269.72075)"
+       spreadMethod="reflect"
+       cx="558.5"
+       cy="176.86218"
+       fx="558.5"
+       fy="176.86218"
+       r="36" />
+    <linearGradient
+       id="linearGradient4357-16-9-9">
+      <stop
+         style="stop-color:#e3cece;stop-opacity:1;"
+         offset="0"
+         id="stop4361-2-1-88" />
+      <stop
+         id="stop4365-24-0-08"
+         offset="1"
+         style="stop-color:#e39696;stop-opacity:0.80821919;" />
+    </linearGradient>
+    <radialGradient
+       r="36"
+       fy="176.86218"
+       fx="558.5"
+       cy="176.86218"
+       cx="558.5"
+       spreadMethod="reflect"
+       gradientTransform="matrix(1.5449591,0,0,1.5449591,-179.0066,-796.2529)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient3270"
+       xlink:href="#linearGradient4357-16-9-9"
+       inkscape:collect="always" />
+    <filter
+       id="filter7038"
+       inkscape:label="Drop Shadow"
+       color-interpolation-filters="sRGB">
+      <feFlood
+         id="feFlood7040"
+         flood-opacity="0.1"
+         flood-color="rgb(0,0,0)"
+         result="flood" />
+      <feComposite
+         in2="SourceGraphic"
+         id="feComposite7042"
+         in="flood"
+         operator="in"
+         result="composite1" />
+      <feGaussianBlur
+         id="feGaussianBlur7044"
+         stdDeviation="2"
+         result="blur" />
+      <feOffset
+         id="feOffset7046"
+         dx="4"
+         dy="4"
+         result="offset" />
+      <feComposite
+         in2="offset"
+         id="feComposite7048"
+         in="SourceGraphic"
+         operator="over"
+         result="composite2" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.98994949"
+     inkscape:cx="582.38282"
+     inkscape:cy="442.96377"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1349"
+     inkscape:window-height="859"
+     inkscape:window-x="2124"
+     inkscape:window-y="264"
+     inkscape:window-maximized="0" />
+  <metadata
+     id="metadata3277">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#f9f9f9;stroke:#c1b7b7;stroke-width:0.89936876;stroke-opacity:1;filter:url(#filter7038)"
+       id="rect6886"
+       width="278.70071"
+       height="280.82199"
+       x="237.03978"
+       y="399.65601"
+       rx="10"
+       ry="10" />
+    <path
+       d="m 594,176.86218 a 35.5,35.5 0 1 1 -71,0 35.5,35.5 0 1 1 71,0 z"
+       sodipodi:ry="35.5"
+       sodipodi:rx="35.5"
+       sodipodi:cy="176.86218"
+       sodipodi:cx="558.5"
+       id="path4341-6-6-1"
+       style="fill:url(#radialGradient3270);fill-opacity:1;stroke:none"
+       sodipodi:type="arc"
+       transform="matrix(0.64726631,0,0,0.64726631,115.86494,515.38768)" />
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="457.51526"
+       y="632.96765"
+       id="text6058-9"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6060-3"
+         x="457.51526"
+         y="632.96765"
+         style="font-size:9px">Unviable</tspan></text>
+    <g
+       id="g4309"
+       transform="matrix(0.55706413,0,0,0.55706413,165.8207,337.4503)">
+      <rect
+         ry="17.951254"
+         rx="17.951254"
+         y="143.36218"
+         x="151"
+         height="63"
+         width="141"
+         id="rect3535"
+         style="fill:#ffeeaa;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305"
+         y="181.36218"
+         x="186"
+         style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#ffeeaa;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:20px;fill:#554400"
+           y="181.36218"
+           x="186"
+           id="tspan4307"
+           sodipodi:role="line">gene 1</tspan></text>
+    </g>
+    <g
+       id="g6245"
+       transform="translate(163.99215,323.60059)">
+      <rect
+         ry="10"
+         rx="10"
+         y="93.711639"
+         x="185.94174"
+         height="35.095039"
+         width="78.546043"
+         id="rect3535-3"
+         style="fill:#d7e3f4;fill-opacity:1;stroke:#000000;stroke-width:0.55706418;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305-8"
+         y="114.23488"
+         x="206.22073"
+         style="font-size:22.28256416px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#162d50;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:11.14128208px;fill:#162d50"
+           y="114.23488"
+           x="206.22073"
+           id="tspan4307-1"
+           sodipodi:role="line">gene 2</tspan></text>
+    </g>
+    <g
+       id="g6157"
+       transform="translate(69.916415,334.60059)">
+      <path
+         transform="matrix(0.64726631,0,0,0.64726631,45.948543,-14.217777)"
+         sodipodi:type="arc"
+         style="fill:url(#radialGradient6243);fill-opacity:1;stroke:none"
+         id="path4341-6-6"
+         sodipodi:cx="558.5"
+         sodipodi:cy="176.86218"
+         sodipodi:rx="35.5"
+         sodipodi:ry="35.5"
+         d="m 594,176.86218 c 0,19.60611 -15.89389,35.5 -35.5,35.5 -19.60611,0 -35.5,-15.89389 -35.5,-35.5 0,-19.60611 15.89389,-35.5 35.5,-35.5 19.60611,0 35.5,15.89389 35.5,35.5 z" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text6058"
+         y="103.36218"
+         x="392"
+         style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:10px"
+           y="103.36218"
+           x="392"
+           id="tspan6060"
+           sodipodi:role="line">Viable</tspan></text>
+    </g>
+    <g
+       id="g4309-6"
+       transform="matrix(0.55706413,0,0,0.55706413,165.8207,402.15129)"
+       style="opacity:0.5">
+      <rect
+         ry="17.951254"
+         rx="17.951254"
+         y="143.36218"
+         x="151"
+         height="63"
+         width="141"
+         id="rect3535-8"
+         style="fill:#ffeeaa;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305-0"
+         y="181.36218"
+         x="186"
+         style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#ffeeaa;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:20px;fill:#554400"
+           y="181.36218"
+           x="186"
+           id="tspan4307-8"
+           sodipodi:role="line">gene 1</tspan></text>
+    </g>
+    <g
+       id="g4309-8"
+       transform="matrix(0.55706413,0,0,0.55706413,165.8207,466.85235)">
+      <rect
+         ry="17.951254"
+         rx="17.951254"
+         y="143.36218"
+         x="151"
+         height="63"
+         width="141"
+         id="rect3535-39"
+         style="fill:#ffeeaa;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305-1"
+         y="181.36218"
+         x="186"
+         style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#ffeeaa;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:20px;fill:#554400"
+           y="181.36218"
+           x="186"
+           id="tspan4307-4"
+           sodipodi:role="line">gene 1</tspan></text>
+    </g>
+    <g
+       id="g4309-0"
+       transform="matrix(0.55706413,0,0,0.55706413,165.8207,532.45517)"
+       style="opacity:0.5">
+      <rect
+         ry="17.951254"
+         rx="17.951254"
+         y="143.36218"
+         x="151"
+         height="63"
+         width="141"
+         id="rect3535-4"
+         style="fill:#ffeeaa;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305-9"
+         y="181.36218"
+         x="186"
+         style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#ffeeaa;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:20px;fill:#554400"
+           y="181.36218"
+           x="186"
+           id="tspan4307-87"
+           sodipodi:role="line">gene 1</tspan></text>
+    </g>
+    <g
+       transform="translate(163.99215,388.30158)"
+       id="g6245-2">
+      <rect
+         ry="10"
+         rx="10"
+         y="93.711639"
+         x="185.94174"
+         height="35.095039"
+         width="78.546043"
+         id="rect3535-3-3"
+         style="fill:#d7e3f4;fill-opacity:1;stroke:#000000;stroke-width:0.55706418;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305-8-7"
+         y="114.23488"
+         x="206.22073"
+         style="font-size:22.28256416px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#162d50;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:11.14128208px;fill:#162d50"
+           y="114.23488"
+           x="206.22073"
+           id="tspan4307-1-6"
+           sodipodi:role="line">gene 2</tspan></text>
+    </g>
+    <g
+       transform="translate(163.99215,453.00263)"
+       id="g6245-8"
+       style="opacity:0.5">
+      <rect
+         ry="10"
+         rx="10"
+         y="93.711639"
+         x="185.94174"
+         height="35.095039"
+         width="78.546043"
+         id="rect3535-3-5"
+         style="fill:#d7e3f4;fill-opacity:1;stroke:#000000;stroke-width:0.55706418;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305-8-0"
+         y="114.23488"
+         x="206.22073"
+         style="font-size:22.28256416px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#162d50;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:11.14128208px;fill:#162d50"
+           y="114.23488"
+           x="206.22073"
+           id="tspan4307-1-2"
+           sodipodi:role="line">gene 2</tspan></text>
+    </g>
+    <g
+       transform="translate(163.99215,518.60546)"
+       id="g6245-4"
+       style="opacity:0.5">
+      <rect
+         ry="10"
+         rx="10"
+         y="93.711639"
+         x="185.94174"
+         height="35.095039"
+         width="78.546043"
+         id="rect3535-3-57"
+         style="fill:#d7e3f4;fill-opacity:1;stroke:#000000;stroke-width:0.55706418;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text4305-8-09"
+         y="114.23488"
+         x="206.22073"
+         style="font-size:22.28256416px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#162d50;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:11.14128208px;fill:#162d50"
+           y="114.23488"
+           x="206.22073"
+           id="tspan4307-1-0"
+           sodipodi:role="line">gene 2</tspan></text>
+    </g>
+    <path
+       style="opacity:0.15486725;fill:#ff0000;fill-opacity:1;stroke:#000000;stroke-width:0.34369537;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 305.82576,477.22378 -16.61883,16.61884 -16.61884,-16.61884 -6.12016,6.12016 16.61884,16.61883 -16.61884,16.61883 6.12016,6.12016 16.61884,-16.61883 16.61883,16.61883 6.12015,-6.12016 -16.61882,-16.61883 16.61882,-16.61883 -6.12015,-6.12016 z"
+       id="rect5204"
+       inkscape:connector-curvature="0" />
+    <path
+       style="opacity:0.15486725;fill:#ff0000;fill-opacity:1;stroke:#000000;stroke-width:0.34369537;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 405.82575,541.22378 -16.61883,16.61884 -16.61884,-16.61884 -6.12016,6.12016 16.61884,16.61883 -16.61884,16.61883 6.12016,6.12016 16.61884,-16.61883 16.61883,16.61883 6.12015,-6.12016 -16.61882,-16.61883 16.61882,-16.61883 -6.12015,-6.12016 z"
+       id="rect5204-7"
+       inkscape:connector-curvature="0" />
+    <path
+       style="opacity:0.15486725;fill:#ff0000;fill-opacity:1;stroke:#000000;stroke-width:0.34369537;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 305.82576,607.12563 -16.61883,16.61884 -16.61884,-16.61884 -6.12016,6.12016 16.61884,16.61883 -16.61884,16.61883 6.12016,6.12016 16.61884,-16.61883 16.61883,16.61883 6.12015,-6.12016 -16.61882,-16.61883 16.61882,-16.61883 -6.12015,-6.12016 z"
+       id="rect5204-2"
+       inkscape:connector-curvature="0" />
+    <path
+       style="opacity:0.15486725;fill:#ff0000;fill-opacity:1;stroke:#000000;stroke-width:0.34369537;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 405.82575,607.12563 -16.61883,16.61884 -16.61884,-16.61884 -6.12016,6.12016 16.61884,16.61883 -16.61884,16.61883 6.12016,6.12016 16.61884,-16.61883 16.61883,16.61883 6.12015,-6.12016 -16.61882,-16.61883 16.61882,-16.61883 -6.12015,-6.12016 z"
+       id="rect5204-0"
+       inkscape:connector-curvature="0" />
+    <g
+       id="g6157-2"
+       transform="translate(69.916415,399.60224)">
+      <path
+         transform="matrix(0.64726631,0,0,0.64726631,45.948543,-14.217777)"
+         sodipodi:type="arc"
+         style="fill:url(#radialGradient6243-64);fill-opacity:1;stroke:none"
+         id="path4341-6-6-5"
+         sodipodi:cx="558.5"
+         sodipodi:cy="176.86218"
+         sodipodi:rx="35.5"
+         sodipodi:ry="35.5"
+         d="m 594,176.86218 c 0,19.60611 -15.89389,35.5 -35.5,35.5 -19.60611,0 -35.5,-15.89389 -35.5,-35.5 0,-19.60611 15.89389,-35.5 35.5,-35.5 19.60611,0 35.5,15.89389 35.5,35.5 z" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text6058-8"
+         y="103.36218"
+         x="392"
+         style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:10px"
+           y="103.36218"
+           x="392"
+           id="tspan6060-1"
+           sodipodi:role="line">Viable</tspan></text>
+    </g>
+    <g
+       id="g6157-8"
+       transform="translate(69.916415,464.60382)">
+      <path
+         transform="matrix(0.64726631,0,0,0.64726631,45.948543,-14.217777)"
+         sodipodi:type="arc"
+         style="fill:url(#radialGradient6243-5);fill-opacity:1;stroke:none"
+         id="path4341-6-6-3"
+         sodipodi:cx="558.5"
+         sodipodi:cy="176.86218"
+         sodipodi:rx="35.5"
+         sodipodi:ry="35.5"
+         d="m 594,176.86218 c 0,19.60611 -15.89389,35.5 -35.5,35.5 -19.60611,0 -35.5,-15.89389 -35.5,-35.5 0,-19.60611 15.89389,-35.5 35.5,-35.5 19.60611,0 35.5,15.89389 35.5,35.5 z" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text6058-0"
+         y="103.36218"
+         x="392"
+         style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+         xml:space="preserve"><tspan
+           style="font-size:10px"
+           y="103.36218"
+           x="392"
+           id="tspan6060-5"
+           sodipodi:role="line">Viable</tspan></text>
+    </g>
+    <path
+       style="opacity:0.15486725;fill:#ff0000;fill-opacity:1;stroke:#000000;stroke-width:0.34369537;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 493.96136,606.41852 -16.61883,16.61884 -16.61884,-16.61884 -6.12016,6.12016 16.61884,16.61883 -16.61884,16.61883 6.12016,6.12016 16.61884,-16.61883 16.61883,16.61883 6.12015,-6.12016 -16.61882,-16.61883 16.61882,-16.61883 -6.12015,-6.12016 z"
+       id="rect5204-2-1-15"
+       inkscape:connector-curvature="0" />
+  </g>
+</svg>

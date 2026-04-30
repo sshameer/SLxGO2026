@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "library(ggplot2)\nlibrary(ggthemes)\nlibrary(ggpmisc)\nlibrary(igraph)\nlibrary(dplyr)\nlibrary(reshape)\nlibrary(gplots)\nlibrary(RColorBrewer)\nlibrary(apcluster)\n\ndata_input_dir <- '/home/g/gb/gb293/phd/data/networks/input'\ndata_output_dir <- '/home/g/gb/gb293/phd/data/networks/output'\norganism_name = 'human'\n\n## Read interaction data\nprint('Reading data')\ninteractions_file = sprintf(\"%s/%s_training_data.csv\", data_output_dir, organism_name)\ndf <- read.csv(interactions_file, sep = ',', header=T, as.is=T)\nnames(df) <- gsub('_._diff', '', names(df))\n\nfactor(df)\n\nsllm <- glm(sl ~ ., data=df, family='binomial')\n\na <- anova(sllm, test=\"Chisq\")\n\npvs <- tail(a[,5], -1) ### Removes the first item used for intercept in anova\nnms <- head(names(df), -1) ### Removes SL\n\npvals <- data.frame(nms, pvs)\nnames(pvals) <- c('variable', 'p.value')\n\n\ndf_melt <- melt(df, id=c('sl'))\n\n\nggplot() +\n  geom_violin(aes(x=sl, y=value, fill=factor(sl), group=factor(sl)), data=df_melt, alpha=0.4) +\n  geom_text(aes(x=-.4, y=1.4, label = paste('p-value=', format.pval(p.value))), data = pvals, size=2.5, hjust='left') +\n  facet_wrap(~variable, ncol=3) +\n  theme_bw()\n  \n\ndf_m <-df %>% select(-sl)\ndf_m <- as.matrix(df_m)\ndf_m\nmy_col <- rev(colorRampPalette(brewer.pal(9,\"GnBu\"))(100))\nr_colors <- colorRampPalette(c(\"cornflowerblue\", \"lightblue\"))(n = nrow(df_m))\nheatmap(df_m, col=my_col, RowSideColors = r_colors, cexRow = 0.1, cexCol = 0.7)\n\n\n\n#  orderedcolors2 <- rainbow(length(df$sl))[order(order(df$sl))]\n# plot(orderedcolors2)\n\n# \n# hclustfunc <- function(x) hclust(x, method=\"complete\")\n# distfunc <- function(x) dist(x,method=\"euclidean\")\n# \n# d <- distfunc(df)\n# fit <- hclustfunc(d)\n# clusters <- cutree(fit, h=100)\n# nofclust.height <-  length(unique(as.vector(clusters)));\n# \n# # Colorings\n# hmcols <- rev(redgreen(100))\n# selcol <- colorRampPalette(brewer.pal(5,\"Set3\"))\n# selcol2 <- colorRampPalette(brewer.pal(5,\"Set1\"))\n# clustcol.height = selcol2(nofclust.height);\n# \n# heatmap.2(as.matrix(df), \n#           trace='none', \n#           dendrogram='both', \n#           key=F,\n#           Colv=T, \n#           scale='row',\n#           hclust=hclustfunc, distfun=distfunc, col=hmcols,\n#           symbreak=T,\n#           margins=c(7,10), keysize=0.1,\n#           lwid=c(5,0.5,3), lhei=c(0.05,0.5),\n#           lmat=rbind(c(5,0,4),c(3,1,2)),\n#           labRow=rownames(df),\n#           #ColSideColors=clustcol.height[clusters],  # This line doesn't work\n#           RowSideColors=clustcol.height[clusters])\n",
+    "created" : 1479474292078.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "555182304",
+    "id" : "8D8B08E9",
+    "lastKnownWriteTime" : 1479901064,
+    "last_content_update" : 1479901064385,
+    "path" : "~/phd/projects/synthetic_lethal/slorth/visualisation/clustering/distributions.R",
+    "project_path" : "distributions.R",
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 3,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

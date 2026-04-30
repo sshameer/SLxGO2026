@@ -1,0 +1,9 @@
+{
+    "path" : "~/phd/projects/synthetic_lethal/slorth/slorth_db",
+    "sortOrder" : [
+        {
+            "ascending" : true,
+            "columnIndex" : 2
+        }
+    ]
+}

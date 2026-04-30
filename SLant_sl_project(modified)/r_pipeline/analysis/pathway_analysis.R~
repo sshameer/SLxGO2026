@@ -1,0 +1,15 @@
+
+library(dplyr)
+
+read.csv('~/lustre/phd/data/training/read
+
+df <- read.csv('~/lustre/phd/data/training/human_full_features.csv', sep='\t') %>%
+   select(shortest_path, sl) 
+
+
+
+mean(filter(df, sl==1)$shortest_path)
+sd(filter(df, sl==1)$shortest_path)
+
+mean(filter(df, sl==0)$shortest_path)
+sd(filter(df, sl==0)$shortest_path)

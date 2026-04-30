@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "\n\nlibrary(downloader)\nlibrary(dplyr)\nlibrary(rafalib)\n\nurl <- \"https://raw.githubusercontent.com/genomicsclass/dagdata/master/inst/extdata/babies.txt\"\nfilename <- basename(url)\ndownload(url, destfile=filename)\nbabies <- read.table(\"babies.txt\", header=TRUE)\n\nbwt.nonsmoke <- filter(babies, smoke==0) %>% select(bwt) %>% unlist \nbwt.smoke <- filter(babies, smoke==1) %>% select(bwt) %>% unlist\n\nmean(bwt.nonsmoke)-mean(bwt.smoke)\npopsd(bwt.nonsmoke)\npopsd(bwt.smoke)\n\nset.seed(1)\n\n# Get samples from both ppulations\ndat.ns <- sample(bwt.nonsmoke, 25)\ndat.s <- sample(bwt.smoke, 25)\n\n# Get sample size\nN <- length(dat.ns)\n\n# Calculate difference between population sample means\nobs <- mean(dat.ns) - mean(dat.s)\n\n# Calcuate the standard error of both samples\nse <- sqrt(var(dat.ns)/N + var(dat.s)/N)\n\n# Calculate t value\ntval <- obs / se\n\n# Calcuate two arm p-value\npval <- 2 * (1 - pnorm(tval))\n\n#Calcualte 99 confidence interval\nqnorm(1 - 0.01/2) * se\n\n\n\n\n##\nMEsure ",
+    "created" : 1481195338114.000,
+    "dirty" : true,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "1868832582",
+    "id" : "949F9DEB",
+    "lastKnownWriteTime" : 2668326540984895105,
+    "last_content_update" : 1481203271479,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 2,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

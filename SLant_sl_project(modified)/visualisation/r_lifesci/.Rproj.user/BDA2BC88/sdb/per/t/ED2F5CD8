@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "\n\n##\n\nlibrary(downloader)\nlibrary(dplyr)\nurl <- \"https://raw.githubusercontent.com/genomicsclass/dagdata/master/inst/extdata/femaleMiceWeights.csv\"\nfilename <- \"femaleMiceWeights.csv\"\nif(!file.exists(\"femaleMiceWeights.csv\")) download(url,destfile=filename)\ndat <- read.csv(filename)\n\nX <- filter(dat, Diet==\"chow\") %>% select(Bodyweight) %>% unlist\nY <- filter(dat, Diet==\"hf\") %>% select(Bodyweight) %>% unlist\n\n\n(mean(Y) - mean(X))/1.469867\n\nN <- length(Y)\nobs <- mean(Y) - mean(X)\nse <- sqrt(var(Y)/N + var(X)/N)\ntstat <- obs / se\n2 * (1 - pnorm(tstat))\n",
+    "created" : 1481190883820.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "3990140280",
+    "id" : "ED2F5CD8",
+    "lastKnownWriteTime" : 1481195327,
+    "last_content_update" : 1481195327546,
+    "path" : "~/phd/projects/synthetic_lethal/networks/visualisation/r_lifesci/week2.R",
+    "project_path" : "week2.R",
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

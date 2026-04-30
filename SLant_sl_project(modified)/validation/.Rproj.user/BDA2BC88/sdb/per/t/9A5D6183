@@ -1,0 +1,21 @@
+{
+    "collab_server" : "",
+    "contents" : "library(ggplot2)\nlibrary(ggthemes)\n\ndf <- read.csv('../validation/validation_figures.csv')\ndf\nval_plot <- ggplot(df, log=\"y\") +\n  aes(x=concentration, y=survival.rate, color=cell.line) +\n  facet_grid(.~inhibitor, scales='free_x') +\n  geom_line() + geom_point() +\n  geom_errorbar(aes(ymin=low_ratio, ymax=high_ratio), width=.1) +\n  xlab(\"Concentration (mM)\") +\n  ylab(\"Survival Rate %\") +\n  theme_bw()\n\nval_plot \nggsave('validation_plot2.pdf', val_plot)\nggsave('validation_plot2.png', val_plot)\n",
+    "created" : 1507019594191.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "1053127270",
+    "id" : "9A5D6183",
+    "lastKnownWriteTime" : 1518172153,
+    "last_content_update" : 1518172153585,
+    "path" : "~/phd/projects/synthetic_lethal/slorth/validation/plot_validation.R",
+    "project_path" : "plot_validation.R",
+    "properties" : {
+        "tempName" : "Untitled1"
+    },
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}

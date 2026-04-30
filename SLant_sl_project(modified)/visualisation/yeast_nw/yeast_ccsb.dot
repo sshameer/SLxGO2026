@@ -1,0 +1,5647 @@
+/* Created by igraph 0.7.1 */
+graph {
+  0 [
+    name=YLR291C
+  ];
+  1 [
+    name=YJL085W
+  ];
+  2 [
+    name=YLR227C
+  ];
+  3 [
+    name=YER106W
+  ];
+  4 [
+    name=YLR010C
+  ];
+  5 [
+    name=YDR013W
+  ];
+  6 [
+    name=YDR439W
+  ];
+  7 [
+    name=YFR008W
+  ];
+  8 [
+    name=YDR373W
+  ];
+  9 [
+    name=YGL068W
+  ];
+  10 [
+    name=YMR077C
+  ];
+  11 [
+    name=YGR024C
+  ];
+  12 [
+    name=YNL204C
+  ];
+  13 [
+    name=YJL137C
+  ];
+  14 [
+    name=YKR010C
+  ];
+  15 [
+    name=YPR046W
+  ];
+  16 [
+    name=YMR001C
+  ];
+  17 [
+    name=YDR300C
+  ];
+  18 [
+    name=YHR022C
+  ];
+  19 [
+    name=YCR060W
+  ];
+  20 [
+    name=YKR068C
+  ];
+  21 [
+    name=YMR004W
+  ];
+  22 [
+    name=YBR166C
+  ];
+  23 [
+    name=YPL135W
+  ];
+  24 [
+    name=YLR257W
+  ];
+  25 [
+    name=YBR244W
+  ];
+  26 [
+    name=YOL129W
+  ];
+  27 [
+    name=YLR424W
+  ];
+  28 [
+    name=YER023W
+  ];
+  29 [
+    name=YNL024C
+  ];
+  30 [
+    name=YDR284C
+  ];
+  31 [
+    name=YMR312W
+  ];
+  32 [
+    name=YKL218C
+  ];
+  33 [
+    name=YBR176W
+  ];
+  34 [
+    name=YER081W
+  ];
+  35 [
+    name=YPR110C
+  ];
+  36 [
+    name=YNL311C
+  ];
+  37 [
+    name=YOL034W
+  ];
+  38 [
+    name=YAR027W
+  ];
+  39 [
+    name=YPL218W
+  ];
+  40 [
+    name=YAL032C
+  ];
+  41 [
+    name=YBR072W
+  ];
+  42 [
+    name=YLL057C
+  ];
+  43 [
+    name=YHR112C
+  ];
+  44 [
+    name=YCL066W
+  ];
+  45 [
+    name=YGL124C
+  ];
+  46 [
+    name=YJL189W
+  ];
+  47 [
+    name=YDR480W
+  ];
+  48 [
+    name=YPL095C
+  ];
+  49 [
+    name=YER087CA
+  ];
+  50 [
+    name=YLR177W
+  ];
+  51 [
+    name=YOR265W
+  ];
+  52 [
+    name=YDL006W
+  ];
+  53 [
+    name=YPL020C
+  ];
+  54 [
+    name=YMR300C
+  ];
+  55 [
+    name=YDL239C
+  ];
+  56 [
+    name=YMR289W
+  ];
+  57 [
+    name=YPR174C
+  ];
+  58 [
+    name=YEL051W
+  ];
+  59 [
+    name=YPL049C
+  ];
+  60 [
+    name=YDL144C
+  ];
+  61 [
+    name=YNL086W
+  ];
+  62 [
+    name=YGL208W
+  ];
+  63 [
+    name=YGL155W
+  ];
+  64 [
+    name=YNR051C
+  ];
+  65 [
+    name=YOR026W
+  ];
+  66 [
+    name=YNL001W
+  ];
+  67 [
+    name=YGL238W
+  ];
+  68 [
+    name=YGR075C
+  ];
+  69 [
+    name=YOR192CA
+  ];
+  70 [
+    name=YIL144W
+  ];
+  71 [
+    name=YIL105WA
+  ];
+  72 [
+    name=YJR011C
+  ];
+  73 [
+    name=YLR120WA
+  ];
+  74 [
+    name=YGR268C
+  ];
+  75 [
+    name=YHR167W
+  ];
+  76 [
+    name=YNR012W
+  ];
+  77 [
+    name=YCL028W
+  ];
+  78 [
+    name=YEL053C
+  ];
+  79 [
+    name=YJL061W
+  ];
+  80 [
+    name=YNR011C
+  ];
+  81 [
+    name=YLR315W
+  ];
+  82 [
+    name=YIR017C
+  ];
+  83 [
+    name=YDR240C
+  ];
+  84 [
+    name=YDR473C
+  ];
+  85 [
+    name=YPL018W
+  ];
+  86 [
+    name=YLR442C
+  ];
+  87 [
+    name=YLR175W
+  ];
+  88 [
+    name=YLR015W
+  ];
+  89 [
+    name=YER146W
+  ];
+  90 [
+    name=YHR076W
+  ];
+  91 [
+    name=YNL094W
+  ];
+  92 [
+    name=YCR083W
+  ];
+  93 [
+    name=YOR007C
+  ];
+  94 [
+    name=YNL138W
+  ];
+  95 [
+    name=YGL181W
+  ];
+  96 [
+    name=YKL191W
+  ];
+  97 [
+    name=YDL057W
+  ];
+  98 [
+    name=YPL151C
+  ];
+  99 [
+    name=YIL152W
+  ];
+  100 [
+    name=YPL077C
+  ];
+  101 [
+    name=YNR034W
+  ];
+  102 [
+    name=YLR021W
+  ];
+  103 [
+    name=YML110C
+  ];
+  104 [
+    name=YGR061C
+  ];
+  105 [
+    name=YIL074C
+  ];
+  106 [
+    name=YDR142C
+  ];
+  107 [
+    name=YFR027W
+  ];
+  108 [
+    name=YPR113W
+  ];
+  109 [
+    name=YGL187C
+  ];
+  110 [
+    name=YJR102C
+  ];
+  111 [
+    name=YBR107C
+  ];
+  112 [
+    name=YER182W
+  ];
+  113 [
+    name=YGR261C
+  ];
+  114 [
+    name=YBR077C
+  ];
+  115 [
+    name=YGR082W
+  ];
+  116 [
+    name=YOR124C
+  ];
+  117 [
+    name=YNL107W
+  ];
+  118 [
+    name=YIL084C
+  ];
+  119 [
+    name=YBL026W
+  ];
+  120 [
+    name=YMR052W
+  ];
+  121 [
+    name=YOR160W
+  ];
+  122 [
+    name=YBR252W
+  ];
+  123 [
+    name=YPL125W
+  ];
+  124 [
+    name=YPL268W
+  ];
+  125 [
+    name=YGL036W
+  ];
+  126 [
+    name=YIR032C
+  ];
+  127 [
+    name=YNL329C
+  ];
+  128 [
+    name=YAL034WA
+  ];
+  129 [
+    name=YKL159C
+  ];
+  130 [
+    name=YMR308C
+  ];
+  131 [
+    name=YCR086W
+  ];
+  132 [
+    name=YLR377C
+  ];
+  133 [
+    name=YML100W
+  ];
+  134 [
+    name=YOR229W
+  ];
+  135 [
+    name=YBR126C
+  ];
+  136 [
+    name=YJR021C
+  ];
+  137 [
+    name=YDR100W
+  ];
+  138 [
+    name=YNR046W
+  ];
+  139 [
+    name=YBR261C
+  ];
+  140 [
+    name=YAL046C
+  ];
+  141 [
+    name=YMR071C
+  ];
+  142 [
+    name=YPL124W
+  ];
+  143 [
+    name=YJR013W
+  ];
+  144 [
+    name=YDL190C
+  ];
+  145 [
+    name=YMR294W
+  ];
+  146 [
+    name=YNL056W
+  ];
+  147 [
+    name=YLR440C
+  ];
+  148 [
+    name=YER128W
+  ];
+  149 [
+    name=YLR026C
+  ];
+  150 [
+    name=YLR254C
+  ];
+  151 [
+    name=YGR177C
+  ];
+  152 [
+    name=YNL315C
+  ];
+  153 [
+    name=YJL104W
+  ];
+  154 [
+    name=YMR024W
+  ];
+  155 [
+    name=YBR254C
+  ];
+  156 [
+    name=YER101C
+  ];
+  157 [
+    name=YDR173C
+  ];
+  158 [
+    name=YIL039W
+  ];
+  159 [
+    name=YGL044C
+  ];
+  160 [
+    name=YMR021C
+  ];
+  161 [
+    name=YOL059W
+  ];
+  162 [
+    name=YDR357C
+  ];
+  163 [
+    name=YHR193C
+  ];
+  164 [
+    name=YNL249C
+  ];
+  165 [
+    name=YDR045C
+  ];
+  166 [
+    name=YJR101W
+  ];
+  167 [
+    name=YLL049W
+  ];
+  168 [
+    name=YML041C
+  ];
+  169 [
+    name=YML071C
+  ];
+  170 [
+    name=YOR158W
+  ];
+  171 [
+    name=YPL149W
+  ];
+  172 [
+    name=YOR284W
+  ];
+  173 [
+    name=YLR082C
+  ];
+  174 [
+    name=YJL030W
+  ];
+  175 [
+    name=YLR409C
+  ];
+  176 [
+    name=YBR080C
+  ];
+  177 [
+    name=YER184C
+  ];
+  178 [
+    name=YHR129C
+  ];
+  179 [
+    name=YOR276W
+  ];
+  180 [
+    name=YML035C
+  ];
+  181 [
+    name=YJL019W
+  ];
+  182 [
+    name=YPR108W
+  ];
+  183 [
+    name=YDL108W
+  ];
+  184 [
+    name=YCR020CA
+  ];
+  185 [
+    name=YDR378C
+  ];
+  186 [
+    name=YGR040W
+  ];
+  187 [
+    name=YJL110C
+  ];
+  188 [
+    name=YOR250C
+  ];
+  189 [
+    name=YPR085C
+  ];
+  190 [
+    name=YLR132C
+  ];
+  191 [
+    name=YGR223C
+  ];
+  192 [
+    name=YLR385C
+  ];
+  193 [
+    name=YHL006C
+  ];
+  194 [
+    name=YPR159CA
+  ];
+  195 [
+    name=YDR195W
+  ];
+  196 [
+    name=YNL111C
+  ];
+  197 [
+    name=YJL075C
+  ];
+  198 [
+    name=YOR379C
+  ];
+  199 [
+    name=YGR142W
+  ];
+  200 [
+    name=YLR376C
+  ];
+  201 [
+    name=YNL263C
+  ];
+  202 [
+    name=YOL012C
+  ];
+  203 [
+    name=YER180C
+  ];
+  204 [
+    name=YNL198C
+  ];
+  205 [
+    name=YDR177W
+  ];
+  206 [
+    name=YBL001C
+  ];
+  207 [
+    name=YDR488C
+  ];
+  208 [
+    name=YNL334C
+  ];
+  209 [
+    name=YFL060C
+  ];
+  210 [
+    name=YIL095W
+  ];
+  211 [
+    name=YHR074W
+  ];
+  212 [
+    name=YDL117W
+  ];
+  213 [
+    name=YHR068W
+  ];
+  214 [
+    name=YHR121W
+  ];
+  215 [
+    name=YBR260C
+  ];
+  216 [
+    name=YBR188C
+  ];
+  217 [
+    name=YKL074C
+  ];
+  218 [
+    name=YPL031C
+  ];
+  219 [
+    name=YIL128W
+  ];
+  220 [
+    name=YKL040C
+  ];
+  221 [
+    name=YML055W
+  ];
+  222 [
+    name=YIL153W
+  ];
+  223 [
+    name=YDR320CA
+  ];
+  224 [
+    name=YKR034W
+  ];
+  225 [
+    name=YDR121W
+  ];
+  226 [
+    name=YDL133CA
+  ];
+  227 [
+    name=YPR066W
+  ];
+  228 [
+    name=YLL010C
+  ];
+  229 [
+    name=YNL078W
+  ];
+  230 [
+    name=YER018C
+  ];
+  231 [
+    name=YHL004W
+  ];
+  232 [
+    name=YGL094C
+  ];
+  233 [
+    name=YOR230W
+  ];
+  234 [
+    name=YMR210W
+  ];
+  235 [
+    name=YGL130W
+  ];
+  236 [
+    name=YKL019W
+  ];
+  237 [
+    name=YPL173W
+  ];
+  238 [
+    name=YOR167C
+  ];
+  239 [
+    name=YGR129W
+  ];
+  240 [
+    name=YJR022W
+  ];
+  241 [
+    name=YKL071W
+  ];
+  242 [
+    name=YIL079C
+  ];
+  243 [
+    name=YDR085C
+  ];
+  244 [
+    name=YIL092W
+  ];
+  245 [
+    name=YML043C
+  ];
+  246 [
+    name=YJL183W
+  ];
+  247 [
+    name=YLR032W
+  ];
+  248 [
+    name=YPL108W
+  ];
+  249 [
+    name=YAL036C
+  ];
+  250 [
+    name=YDL045C
+  ];
+  251 [
+    name=YHR134W
+  ];
+  252 [
+    name=YDR476C
+  ];
+  253 [
+    name=YDR239C
+  ];
+  254 [
+    name=YMR111C
+  ];
+  255 [
+    name=YBL078C
+  ];
+  256 [
+    name=YOR028C
+  ];
+  257 [
+    name=YDL209C
+  ];
+  258 [
+    name=YBR102C
+  ];
+  259 [
+    name=YKL157W
+  ];
+  260 [
+    name=YKL069W
+  ];
+  261 [
+    name=YHR114W
+  ];
+  262 [
+    name=YML062C
+  ];
+  263 [
+    name=YLR350W
+  ];
+  264 [
+    name=YPL251W
+  ];
+  265 [
+    name=YPL022W
+  ];
+  266 [
+    name=YHR113W
+  ];
+  267 [
+    name=YOR108W
+  ];
+  268 [
+    name=YFL017WA
+  ];
+  269 [
+    name=YBR233W
+  ];
+  270 [
+    name=YML008C
+  ];
+  271 [
+    name=YLR219W
+  ];
+  272 [
+    name=YMR314W
+  ];
+  273 [
+    name=YJR068W
+  ];
+  274 [
+    name=YJR075W
+  ];
+  275 [
+    name=YNL219C
+  ];
+  276 [
+    name=YMR033W
+  ];
+  277 [
+    name=YCL021WA
+  ];
+  278 [
+    name=YMR117C
+  ];
+  279 [
+    name=YDL015C
+  ];
+  280 [
+    name=YMR028W
+  ];
+  281 [
+    name=YGL225W
+  ];
+  282 [
+    name=YCR009C
+  ];
+  283 [
+    name=YOR385W
+  ];
+  284 [
+    name=YGL037C
+  ];
+  285 [
+    name=YOL143C
+  ];
+  286 [
+    name=YNL104C
+  ];
+  287 [
+    name=YDL125C
+  ];
+  288 [
+    name=YGL122C
+  ];
+  289 [
+    name=YIL053W
+  ];
+  290 [
+    name=YPL201C
+  ];
+  291 [
+    name=YIL109C
+  ];
+  292 [
+    name=YNL124W
+  ];
+  293 [
+    name=YMR096W
+  ];
+  294 [
+    name=YPL094C
+  ];
+  295 [
+    name=YLR245C
+  ];
+  296 [
+    name=YDR502C
+  ];
+  297 [
+    name=YLR157C
+  ];
+  298 [
+    name=YNL153C
+  ];
+  299 [
+    name=YFR024CA
+  ];
+  300 [
+    name=YIR034C
+  ];
+  301 [
+    name=YIL069C
+  ];
+  302 [
+    name=YLR392C
+  ];
+  303 [
+    name=YGR286C
+  ];
+  304 [
+    name=YKL063C
+  ];
+  305 [
+    name=YJR024C
+  ];
+  306 [
+    name=YOL133W
+  ];
+  307 [
+    name=YER056CA
+  ];
+  308 [
+    name=YGR086C
+  ];
+  309 [
+    name=YLR180W
+  ];
+  310 [
+    name=YIR035C
+  ];
+  311 [
+    name=YHL018W
+  ];
+  312 [
+    name=YNL333W
+  ];
+  313 [
+    name=YDR032C
+  ];
+  314 [
+    name=YHR105W
+  ];
+  315 [
+    name=YOR304CA
+  ];
+  316 [
+    name=YER063W
+  ];
+  317 [
+    name=YOR181W
+  ];
+  318 [
+    name=YJR046W
+  ];
+  319 [
+    name=YLR393W
+  ];
+  320 [
+    name=YHR123W
+  ];
+  321 [
+    name=YJR047C
+  ];
+  322 [
+    name=YEL034W
+  ];
+  323 [
+    name=YDR510W
+  ];
+  324 [
+    name=YDR518W
+  ];
+  325 [
+    name=YPL129W
+  ];
+  326 [
+    name=YOL111C
+  ];
+  327 [
+    name=YLR215C
+  ];
+  328 [
+    name=YNR007C
+  ];
+  329 [
+    name=YHL039W
+  ];
+  330 [
+    name=YMR061W
+  ];
+  331 [
+    name=YDR498C
+  ];
+  332 [
+    name=YGR262C
+  ];
+  333 [
+    name=YMR146C
+  ];
+  334 [
+    name=YJL173C
+  ];
+  335 [
+    name=YLR208W
+  ];
+  336 [
+    name=YPL204W
+  ];
+  337 [
+    name=YGR195W
+  ];
+  338 [
+    name=YHR072WA
+  ];
+  339 [
+    name=YBL101C
+  ];
+  340 [
+    name=YNL063W
+  ];
+  341 [
+    name=YGR119C
+  ];
+  342 [
+    name=YCL046W
+  ];
+  343 [
+    name=YJL048C
+  ];
+  344 [
+    name=YDR453C
+  ];
+  345 [
+    name=YLR089C
+  ];
+  346 [
+    name=YMR298W
+  ];
+  347 [
+    name=YCR088W
+  ];
+  348 [
+    name=YGR240C
+  ];
+  349 [
+    name=YOR226C
+  ];
+  350 [
+    name=YIL045W
+  ];
+  351 [
+    name=YGL145W
+  ];
+  352 [
+    name=YKR048C
+  ];
+  353 [
+    name=YMR257C
+  ];
+  354 [
+    name=YBR279W
+  ];
+  355 [
+    name=YDR486C
+  ];
+  356 [
+    name=YDR001C
+  ];
+  357 [
+    name=YIL085C
+  ];
+  358 [
+    name=YER009W
+  ];
+  359 [
+    name=YKL168C
+  ];
+  360 [
+    name=YNL152W
+  ];
+  361 [
+    name=YLR330W
+  ];
+  362 [
+    name=YBL047C
+  ];
+  363 [
+    name=YGL071W
+  ];
+  364 [
+    name=YJR056C
+  ];
+  365 [
+    name=YER010C
+  ];
+  366 [
+    name=YHR111W
+  ];
+  367 [
+    name=YHR211W
+  ];
+  368 [
+    name=YLR328W
+  ];
+  369 [
+    name=YBR111C
+  ];
+  370 [
+    name=YJR050W
+  ];
+  371 [
+    name=YDR397C
+  ];
+  372 [
+    name=YEL054C
+  ];
+  373 [
+    name=YDR418W
+  ];
+  374 [
+    name=YAL044WA
+  ];
+  375 [
+    name=YDR411C
+  ];
+  376 [
+    name=YLR279W
+  ];
+  377 [
+    name=YPR191W
+  ];
+  378 [
+    name=YJR023C
+  ];
+  379 [
+    name=YDL220C
+  ];
+  380 [
+    name=YLR268W
+  ];
+  381 [
+    name=YPR107C
+  ];
+  382 [
+    name=YDR364C
+  ];
+  383 [
+    name=YOR210W
+  ];
+  384 [
+    name=YDR138W
+  ];
+  385 [
+    name=YNL222W
+  ];
+  386 [
+    name=YNL075W
+  ];
+  387 [
+    name=YDR374C
+  ];
+  388 [
+    name=YJR118C
+  ];
+  389 [
+    name=YKL142W
+  ];
+  390 [
+    name=YCL033C
+  ];
+  391 [
+    name=YMR294WA
+  ];
+  392 [
+    name=YMR067C
+  ];
+  393 [
+    name=YLR031W
+  ];
+  394 [
+    name=YJR003C
+  ];
+  395 [
+    name=YNL288W
+  ];
+  396 [
+    name=YOL054W
+  ];
+  397 [
+    name=YOR095C
+  ];
+  398 [
+    name=YOR159C
+  ];
+  399 [
+    name=YBR194W
+  ];
+  400 [
+    name=YOR094W
+  ];
+  401 [
+    name=YPR082C
+  ];
+  402 [
+    name=YER126C
+  ];
+  403 [
+    name=YGR263C
+  ];
+  404 [
+    name=YDR212W
+  ];
+  405 [
+    name=YDL207W
+  ];
+  406 [
+    name=YDR036C
+  ];
+  407 [
+    name=YDR107C
+  ];
+  408 [
+    name=YOR361C
+  ];
+  409 [
+    name=YJL097W
+  ];
+  410 [
+    name=YDR296W
+  ];
+  411 [
+    name=YLR167W
+  ];
+  412 [
+    name=YGR123C
+  ];
+  413 [
+    name=YDR086C
+  ];
+  414 [
+    name=YDR477W
+  ];
+  415 [
+    name=YDL090C
+  ];
+  416 [
+    name=YDR214W
+  ];
+  417 [
+    name=YMR213W
+  ];
+  418 [
+    name=YLR262C
+  ];
+  419 [
+    name=YOR308C
+  ];
+  420 [
+    name=YBL025W
+  ];
+  421 [
+    name=YPR071W
+  ];
+  422 [
+    name=YAL020C
+  ];
+  423 [
+    name=YMR316W
+  ];
+  424 [
+    name=TORF21
+  ];
+  425 [
+    name=YNL147W
+  ];
+  426 [
+    name=YBR212W
+  ];
+  427 [
+    name=YGL048C
+  ];
+  428 [
+    name=YJR053W
+  ];
+  429 [
+    name=YJL155C
+  ];
+  430 [
+    name=YKL211C
+  ];
+  431 [
+    name=YOR322C
+  ];
+  432 [
+    name=YHR131C
+  ];
+  433 [
+    name=YEL056W
+  ];
+  434 [
+    name=YGR063C
+  ];
+  435 [
+    name=YLR119W
+  ];
+  436 [
+    name=YCR004C
+  ];
+  437 [
+    name=YBR052C
+  ];
+  438 [
+    name=YML053C
+  ];
+  439 [
+    name=YDL113C
+  ];
+  440 [
+    name=YDL164C
+  ];
+  441 [
+    name=YLL017W
+  ];
+  442 [
+    name=YIL122W
+  ];
+  443 [
+    name=YML028W
+  ];
+  444 [
+    name=YDR256C
+  ];
+  445 [
+    name=YBR221C
+  ];
+  446 [
+    name=TORF19
+  ];
+  447 [
+    name=YCR020C
+  ];
+  448 [
+    name=YHR060W
+  ];
+  449 [
+    name=YDR520C
+  ];
+  450 [
+    name=YBR150C
+  ];
+  451 [
+    name=YNL189W
+  ];
+  452 [
+    name=YDL189W
+  ];
+  453 [
+    name=YOL109W
+  ];
+  454 [
+    name=YIL008W
+  ];
+  455 [
+    name=YJL127WA
+  ];
+  456 [
+    name=YGL144C
+  ];
+  457 [
+    name=YGR130C
+  ];
+  458 [
+    name=YPR153W
+  ];
+  459 [
+    name=YHR184W
+  ];
+  460 [
+    name=YMR059W
+  ];
+  461 [
+    name=YOR129C
+  ];
+  462 [
+    name=YMR276W
+  ];
+  463 [
+    name=YBR123C
+  ];
+  464 [
+    name=YGR113W
+  ];
+  465 [
+    name=YDL053C
+  ];
+  466 [
+    name=YBR094W
+  ];
+  467 [
+    name=YGL051W
+  ];
+  468 [
+    name=YOL003C
+  ];
+  469 [
+    name=YMR135C
+  ];
+  470 [
+    name=YKR014C
+  ];
+  471 [
+    name=YKL154W
+  ];
+  472 [
+    name=YJR039W
+  ];
+  473 [
+    name=YLR108C
+  ];
+  474 [
+    name=YGL090W
+  ];
+  475 [
+    name=YAR028W
+  ];
+  476 [
+    name=YJL117W
+  ];
+  477 [
+    name=YDR132C
+  ];
+  478 [
+    name=YJL058C
+  ];
+  479 [
+    name=YJR044C
+  ];
+  480 [
+    name=YIL105C
+  ];
+  481 [
+    name=YLR386W
+  ];
+  482 [
+    name=YOL126C
+  ];
+  483 [
+    name=YPR118W
+  ];
+  484 [
+    name=YAL055W
+  ];
+  485 [
+    name=YJR010CA
+  ];
+  486 [
+    name=YNL149C
+  ];
+  487 [
+    name=YFL039C
+  ];
+  488 [
+    name=YBR241C
+  ];
+  489 [
+    name=YFL017C
+  ];
+  490 [
+    name=YIR038C
+  ];
+  491 [
+    name=YPR048W
+  ];
+  492 [
+    name=YOR111W
+  ];
+  493 [
+    name=YPL053C
+  ];
+  494 [
+    name=YGL004C
+  ];
+  495 [
+    name=YDL100C
+  ];
+  496 [
+    name=YPR158W
+  ];
+  497 [
+    name=YLR345W
+  ];
+  498 [
+    name=YKL122C
+  ];
+  499 [
+    name=YKL008C
+  ];
+  500 [
+    name=YBR042C
+  ];
+  501 [
+    name=YNR064C
+  ];
+  502 [
+    name=YCR068W
+  ];
+  503 [
+    name=YIL026C
+  ];
+  504 [
+    name=YOL145C
+  ];
+  505 [
+    name=YBR200W
+  ];
+  506 [
+    name=YJR057W
+  ];
+  507 [
+    name=YKL189W
+  ];
+  508 [
+    name=YNR067C
+  ];
+  509 [
+    name=YBR029C
+  ];
+  510 [
+    name=YGL115W
+  ];
+  511 [
+    name=YPL267W
+  ];
+  512 [
+    name=YML051W
+  ];
+  513 [
+    name=YPL070W
+  ];
+  514 [
+    name=YEL042W
+  ];
+  515 [
+    name=YMR047C
+  ];
+  516 [
+    name=YAL021C
+  ];
+  517 [
+    name=YLL014W
+  ];
+  518 [
+    name=YGR099W
+  ];
+  519 [
+    name=YLL045C
+  ];
+  520 [
+    name=YNL126W
+  ];
+  521 [
+    name=YPL088W
+  ];
+  522 [
+    name=YFL047W
+  ];
+  523 [
+    name=YML106W
+  ];
+  524 [
+    name=YGL156W
+  ];
+  525 [
+    name=YDR171W
+  ];
+  526 [
+    name=YML082W
+  ];
+  527 [
+    name=YGR088W
+  ];
+  528 [
+    name=YPR049C
+  ];
+  529 [
+    name=YER024W
+  ];
+  530 [
+    name=YPR193C
+  ];
+  531 [
+    name=YHR140W
+  ];
+  532 [
+    name=YNL044W
+  ];
+  533 [
+    name=YOL018C
+  ];
+  534 [
+    name=YDR513W
+  ];
+  535 [
+    name=YLR297W
+  ];
+  536 [
+    name=YDL072C
+  ];
+  537 [
+    name=YGL221C
+  ];
+  538 [
+    name=YER188W
+  ];
+  539 [
+    name=YOR283W
+  ];
+  540 [
+    name=YHR034C
+  ];
+  541 [
+    name=YJR058C
+  ];
+  542 [
+    name=YPL100W
+  ];
+  543 [
+    name=YFL038C
+  ];
+  544 [
+    name=YJL011C
+  ];
+  545 [
+    name=YOR109W
+  ];
+  546 [
+    name=YOR054C
+  ];
+  547 [
+    name=YOR117W
+  ];
+  548 [
+    name=YBR234C
+  ];
+  549 [
+    name=YGR180C
+  ];
+  550 [
+    name=YNL099C
+  ];
+  551 [
+    name=YJR136C
+  ];
+  552 [
+    name=YKL075C
+  ];
+  553 [
+    name=YBR201W
+  ];
+  554 [
+    name=YIL162W
+  ];
+  555 [
+    name=YGL086W
+  ];
+  556 [
+    name=YBL057C
+  ];
+  557 [
+    name=YKL192C
+  ];
+  558 [
+    name=YER017C
+  ];
+  559 [
+    name=YDR304C
+  ];
+  560 [
+    name=YBR182C
+  ];
+  561 [
+    name=YHR057C
+  ];
+  562 [
+    name=YGR029W
+  ];
+  563 [
+    name=YBR276C
+  ];
+  564 [
+    name=YKL214C
+  ];
+  565 [
+    name=YDR314C
+  ];
+  566 [
+    name=YHR128W
+  ];
+  567 [
+    name=YMR218C
+  ];
+  568 [
+    name=YML077W
+  ];
+  569 [
+    name=YDR051C
+  ];
+  570 [
+    name=YJL025W
+  ];
+  571 [
+    name=YPL122C
+  ];
+  572 [
+    name=YDL157C
+  ];
+  573 [
+    name=YPL280W
+  ];
+  574 [
+    name=YOR136W
+  ];
+  575 [
+    name=YER022W
+  ];
+  576 [
+    name=YER134C
+  ];
+  577 [
+    name=YIL051C
+  ];
+  578 [
+    name=YER015W
+  ];
+  579 [
+    name=YLR244C
+  ];
+  580 [
+    name=YLR011W
+  ];
+  581 [
+    name=YLR389C
+  ];
+  582 [
+    name=YJL068C
+  ];
+  583 [
+    name=YEL020C
+  ];
+  584 [
+    name=YPR149W
+  ];
+  585 [
+    name=YNL286W
+  ];
+  586 [
+    name=YJL121C
+  ];
+  587 [
+    name=YKR043C
+  ];
+  588 [
+    name=YFL044C
+  ];
+  589 [
+    name=YDR328C
+  ];
+  590 [
+    name=YNL049C
+  ];
+  591 [
+    name=YMR092C
+  ];
+  592 [
+    name=YNL093W
+  ];
+  593 [
+    name=YBR195C
+  ];
+  594 [
+    name=YHR096C
+  ];
+  595 [
+    name=YGR074W
+  ];
+  596 [
+    name=YGR038W
+  ];
+  597 [
+    name=YBR243C
+  ];
+  598 [
+    name=YIL124W
+  ];
+  599 [
+    name=YBR126WA
+  ];
+  600 [
+    name=YNR030W
+  ];
+  601 [
+    name=YGL104C
+  ];
+  602 [
+    name=YGR027C
+  ];
+  603 [
+    name=YDR361C
+  ];
+  604 [
+    name=YBL037W
+  ];
+  605 [
+    name=YPR181C
+  ];
+  606 [
+    name=YLL036C
+  ];
+  607 [
+    name=YOL061W
+  ];
+  608 [
+    name=YGR250C
+  ];
+  609 [
+    name=YLR173W
+  ];
+  610 [
+    name=YNL135C
+  ];
+  611 [
+    name=YDL195W
+  ];
+  612 [
+    name=YIR036C
+  ];
+  613 [
+    name=YNL277W
+  ];
+  614 [
+    name=YMR079W
+  ];
+  615 [
+    name=YLR455W
+  ];
+  616 [
+    name=YGL095C
+  ];
+  617 [
+    name=YKL181W
+  ];
+  618 [
+    name=YHR180W
+  ];
+  619 [
+    name=YMR016C
+  ];
+  620 [
+    name=YML101C
+  ];
+  621 [
+    name=YPL157W
+  ];
+  622 [
+    name=YER150W
+  ];
+  623 [
+    name=YDL184C
+  ];
+  624 [
+    name=YLR096W
+  ];
+  625 [
+    name=YLL001W
+  ];
+  626 [
+    name=YGR122W
+  ];
+  627 [
+    name=YAL027W
+  ];
+  628 [
+    name=YGL213C
+  ];
+  629 [
+    name=YOR301W
+  ];
+  630 [
+    name=YOR321W
+  ];
+  631 [
+    name=YHR026W
+  ];
+  632 [
+    name=YDR159W
+  ];
+  633 [
+    name=YJL090C
+  ];
+  634 [
+    name=YCR063W
+  ];
+  635 [
+    name=YMR121C
+  ];
+  636 [
+    name=YOL089C
+  ];
+  637 [
+    name=YML064C
+  ];
+  638 [
+    name=YGR028W
+  ];
+  639 [
+    name=YML038C
+  ];
+  640 [
+    name=YJR073C
+  ];
+  641 [
+    name=YIL065C
+  ];
+  642 [
+    name=YPR075C
+  ];
+  643 [
+    name=YDR526C
+  ];
+  644 [
+    name=YCR073C
+  ];
+  645 [
+    name=YML042W
+  ];
+  646 [
+    name=YML014W
+  ];
+  647 [
+    name=YBL091CA
+  ];
+  648 [
+    name=YPR173C
+  ];
+  649 [
+    name=YML125C
+  ];
+  650 [
+    name=YIR015W
+  ];
+  651 [
+    name=YOR288C
+  ];
+  652 [
+    name=YIL033C
+  ];
+  653 [
+    name=YHL003C
+  ];
+  654 [
+    name=YGR247W
+  ];
+  655 [
+    name=YPR017C
+  ];
+  656 [
+    name=YOL149W
+  ];
+  657 [
+    name=YCR027C
+  ];
+  658 [
+    name=YHL033C
+  ];
+  659 [
+    name=YNL181W
+  ];
+  660 [
+    name=YKL132C
+  ];
+  661 [
+    name=YGL053W
+  ];
+  662 [
+    name=YOR258W
+  ];
+  663 [
+    name=YGR205W
+  ];
+  664 [
+    name=YDR446W
+  ];
+  665 [
+    name=YNL229C
+  ];
+  666 [
+    name=YMR233W
+  ];
+  667 [
+    name=YPL209C
+  ];
+  668 [
+    name=YGL153W
+  ];
+  669 [
+    name=YNL088W
+  ];
+  670 [
+    name=YKL032C
+  ];
+  671 [
+    name=YML023C
+  ];
+  672 [
+    name=YBR249C
+  ];
+  673 [
+    name=YGL087C
+  ];
+  674 [
+    name=YGR179C
+  ];
+  675 [
+    name=YPR019W
+  ];
+  676 [
+    name=YJR052W
+  ];
+  677 [
+    name=YAL016W
+  ];
+  678 [
+    name=YKL043W
+  ];
+  679 [
+    name=YBR223C
+  ];
+  680 [
+    name=YJR076C
+  ];
+  681 [
+    name=YFR047C
+  ];
+  682 [
+    name=YDR335W
+  ];
+  683 [
+    name=YHR090C
+  ];
+  684 [
+    name=YNL273W
+  ];
+  685 [
+    name=YNL042W
+  ];
+  686 [
+    name=YMR219W
+  ];
+  687 [
+    name=YLL060C
+  ];
+  688 [
+    name=YDL044C
+  ];
+  689 [
+    name=YOR144C
+  ];
+  690 [
+    name=YDR174W
+  ];
+  691 [
+    name=YGL060W
+  ];
+  692 [
+    name=YMR159C
+  ];
+  693 [
+    name=YDL208W
+  ];
+  694 [
+    name=YML016C
+  ];
+  695 [
+    name=YLR423C
+  ];
+  696 [
+    name=YGR238C
+  ];
+  697 [
+    name=YOL123W
+  ];
+  698 [
+    name=YBR264C
+  ];
+  699 [
+    name=YFL009W
+  ];
+  700 [
+    name=YIR001C
+  ];
+  701 [
+    name=YLR432W
+  ];
+  702 [
+    name=YGL108C
+  ];
+  703 [
+    name=YER112W
+  ];
+  704 [
+    name=YNL171C
+  ];
+  705 [
+    name=YIR003W
+  ];
+  706 [
+    name=YGR144W
+  ];
+  707 [
+    name=YLR058C
+  ];
+  708 [
+    name=YKL197C
+  ];
+  709 [
+    name=YNL062C
+  ];
+  710 [
+    name=YBR087W
+  ];
+  711 [
+    name=YMR227C
+  ];
+  712 [
+    name=YNL251C
+  ];
+  713 [
+    name=YPR069C
+  ];
+  714 [
+    name=YJR007W
+  ];
+  715 [
+    name=YGL112C
+  ];
+  716 [
+    name=YMR124W
+  ];
+  717 [
+    name=YLR399C
+  ];
+  718 [
+    name=YDL064W
+  ];
+  719 [
+    name=YAL024C
+  ];
+  720 [
+    name=YJL031C
+  ];
+  721 [
+    name=YLR335W
+  ];
+  722 [
+    name=YNL021W
+  ];
+  723 [
+    name=YDL105W
+  ];
+  724 [
+    name=YGR098C
+  ];
+  725 [
+    name=YBR088C
+  ];
+  726 [
+    name=YOR353C
+  ];
+  727 [
+    name=YER157W
+  ];
+  728 [
+    name=YPL259C
+  ];
+  729 [
+    name=YDL055C
+  ];
+  730 [
+    name=YDR167W
+  ];
+  731 [
+    name=YER092W
+  ];
+  732 [
+    name=YHR106W
+  ];
+  733 [
+    name=YLR438CA
+  ];
+  734 [
+    name=YKR026C
+  ];
+  735 [
+    name=YAR033W
+  ];
+  736 [
+    name=YLR181C
+  ];
+  737 [
+    name=YHR107C
+  ];
+  738 [
+    name=YMR275C
+  ];
+  739 [
+    name=YPR176C
+  ];
+  740 [
+    name=YLR293C
+  ];
+  741 [
+    name=YGR057C
+  ];
+  742 [
+    name=YLR452C
+  ];
+  743 [
+    name=YKL103C
+  ];
+  744 [
+    name=YLR275W
+  ];
+  745 [
+    name=YNL113W
+  ];
+  746 [
+    name=YFL037W
+  ];
+  747 [
+    name=YNL102W
+  ];
+  748 [
+    name=YOR194C
+  ];
+  749 [
+    name=YGR121C
+  ];
+  750 [
+    name=YDR115W
+  ];
+  751 [
+    name=YDL076C
+  ];
+  752 [
+    name=YDL084W
+  ];
+  753 [
+    name=YKL052C
+  ];
+  754 [
+    name=YIL160C
+  ];
+  755 [
+    name=YLR006C
+  ];
+  756 [
+    name=YJL124C
+  ];
+  757 [
+    name=YGR120C
+  ];
+  758 [
+    name=YIL007C
+  ];
+  759 [
+    name=YDR004W
+  ];
+  760 [
+    name=YHR025W
+  ];
+  761 [
+    name=YPL174C
+  ];
+  762 [
+    name=YJL006C
+  ];
+  763 [
+    name=YGL058W
+  ];
+  764 [
+    name=YBR109C
+  ];
+  765 [
+    name=YPR143W
+  ];
+  766 [
+    name=YDR205W
+  ];
+  767 [
+    name=YKL117W
+  ];
+  768 [
+    name=YLL042C
+  ];
+  769 [
+    name=YGL026C
+  ];
+  770 [
+    name=YFL045C
+  ];
+  771 [
+    name=YLL022C
+  ];
+  772 [
+    name=YFR034C
+  ];
+  773 [
+    name=YNL155W
+  ];
+  774 [
+    name=YOR162C
+  ];
+  775 [
+    name=YMR267W
+  ];
+  776 [
+    name=YBR101C
+  ];
+  777 [
+    name=YDL132W
+  ];
+  778 [
+    name=YKL003WA
+  ];
+  779 [
+    name=YDR434W
+  ];
+  780 [
+    name=YDL236W
+  ];
+  781 [
+    name=YDL101C
+  ];
+  782 [
+    name=YGL065C
+  ];
+  783 [
+    name=YDR122W
+  ];
+  784 [
+    name=YOR101W
+  ];
+  785 [
+    name=YPR062W
+  ];
+  786 [
+    name=YDR059C
+  ];
+  787 [
+    name=YMR087W
+  ];
+  788 [
+    name=YMR322C
+  ];
+  789 [
+    name=YBR006W
+  ];
+  790 [
+    name=YNL040W
+  ];
+  791 [
+    name=YDR531W
+  ];
+  792 [
+    name=YDR063W
+  ];
+  793 [
+    name=YBR019C
+  ];
+  794 [
+    name=YGR149W
+  ];
+  795 [
+    name=YGL240W
+  ];
+  796 [
+    name=YJL134W
+  ];
+  797 [
+    name=YNL316C
+  ];
+  798 [
+    name=YBR242W
+  ];
+  799 [
+    name=YDL212W
+  ];
+  800 [
+    name=YDR027C
+  ];
+  801 [
+    name=YHL031C
+  ];
+  802 [
+    name=YEL032W
+  ];
+  803 [
+    name=YOR223W
+  ];
+  804 [
+    name=YNR075W
+  ];
+  805 [
+    name=YJR070C
+  ];
+  806 [
+    name=YBR162WA
+  ];
+  807 [
+    name=YDR431W
+  ];
+  808 [
+    name=YJL135W
+  ];
+  809 [
+    name=YGR140W
+  ];
+  810 [
+    name=YJL077WB
+  ];
+  811 [
+    name=YGR081C
+  ];
+  812 [
+    name=YGL247W
+  ];
+  813 [
+    name=YBR134W
+  ];
+  814 [
+    name=TORF47
+  ];
+  815 [
+    name=YPL034W
+  ];
+  816 [
+    name=YMR141C
+  ];
+  817 [
+    name=YEL072W
+  ];
+  818 [
+    name=YMR060C
+  ];
+  819 [
+    name=YDR222W
+  ];
+  820 [
+    name=YPL243W
+  ];
+  821 [
+    name=Q0085
+  ];
+  822 [
+    name=TORF1
+  ];
+  823 [
+    name=YHR130C
+  ];
+  824 [
+    name=YBL033C
+  ];
+  825 [
+    name=YGR047C
+  ];
+  826 [
+    name=YKR066C
+  ];
+  827 [
+    name=YDL120W
+  ];
+  828 [
+    name=YCR021C
+  ];
+  829 [
+    name=YBR122C
+  ];
+  830 [
+    name=YGR203W
+  ];
+  831 [
+    name=YCR051W
+  ];
+  832 [
+    name=YGL252C
+  ];
+  833 [
+    name=YOR269W
+  ];
+  834 [
+    name=YHR137W
+  ];
+  835 [
+    name=YDR242W
+  ];
+  836 [
+    name=YNR027W
+  ];
+  837 [
+    name=YCR024C
+  ];
+  838 [
+    name=YKR097W
+  ];
+  839 [
+    name=YMR170C
+  ];
+  840 [
+    name=YBR153W
+  ];
+  841 [
+    name=YAL012W
+  ];
+  842 [
+    name=YNL098C
+  ];
+  843 [
+    name=YML079W
+  ];
+  844 [
+    name=YDR047W
+  ];
+  845 [
+    name=YDR399W
+  ];
+  846 [
+    name=YKR094C
+  ];
+  847 [
+    name=YPR037C
+  ];
+  848 [
+    name=YGR284C
+  ];
+  849 [
+    name=YNL029C
+  ];
+  850 [
+    name=YIL046W
+  ];
+  851 [
+    name=YML097C
+  ];
+  852 [
+    name=YPL144W
+  ];
+  853 [
+    name=YOL065C
+  ];
+  854 [
+    name=YLR036C
+  ];
+  855 [
+    name=YJL185C
+  ];
+  856 [
+    name=YFL028C
+  ];
+  857 [
+    name=YNL131W
+  ];
+  858 [
+    name=YIR037W
+  ];
+  859 [
+    name=YPL176C
+  ];
+  860 [
+    name=YML025C
+  ];
+  861 [
+    name=YDL031W
+  ];
+  862 [
+    name=YPL260W
+  ];
+  863 [
+    name=YPL164C
+  ];
+  864 [
+    name=YGR067C
+  ];
+  865 [
+    name=YOR377W
+  ];
+  866 [
+    name=YDL166C
+  ];
+  867 [
+    name=YMR197C
+  ];
+  868 [
+    name=YER143W
+  ];
+  869 [
+    name=YAL054C
+  ];
+  870 [
+    name=YGL106W
+  ];
+  871 [
+    name=YDR044W
+  ];
+  872 [
+    name=YDR353W
+  ];
+  873 [
+    name=YCR105W
+  ];
+  874 [
+    name=YCL059C
+  ];
+  875 [
+    name=YNR014W
+  ];
+  876 [
+    name=YJL083W
+  ];
+  877 [
+    name=YER052C
+  ];
+  878 [
+    name=YDR441C
+  ];
+  879 [
+    name=YJR121W
+  ];
+  880 [
+    name=YDL073W
+  ];
+  881 [
+    name=YBL020W
+  ];
+  882 [
+    name=YLR114C
+  ];
+  883 [
+    name=YPL266W
+  ];
+  884 [
+    name=YLR186W
+  ];
+  885 [
+    name=YML018C
+  ];
+  886 [
+    name=YGR017W
+  ];
+  887 [
+    name=YLR267W
+  ];
+  888 [
+    name=YJL145W
+  ];
+  889 [
+    name=YIL018W
+  ];
+  890 [
+    name=YLR333C
+  ];
+  891 [
+    name=YLR359W
+  ];
+  892 [
+    name=YBL069W
+  ];
+  893 [
+    name=YKL098W
+  ];
+  894 [
+    name=YLR439W
+  ];
+  895 [
+    name=YGL054C
+  ];
+  896 [
+    name=YBR205W
+  ];
+  897 [
+    name=YMR104C
+  ];
+  898 [
+    name=YNL217W
+  ];
+  899 [
+    name=YJR084W
+  ];
+  900 [
+    name=YML029W
+  ];
+  901 [
+    name=YGL141W
+  ];
+  902 [
+    name=YKL212W
+  ];
+  903 [
+    name=YDR116C
+  ];
+  904 [
+    name=YER086W
+  ];
+  905 [
+    name=YBR057C
+  ];
+  906 [
+    name=YDR208W
+  ];
+  907 [
+    name=YDR082W
+  ];
+  908 [
+    name=YPR135W
+  ];
+  909 [
+    name=YGR267C
+  ];
+  910 [
+    name=YMR029C
+  ];
+  911 [
+    name=YJL199C
+  ];
+  912 [
+    name=YJR135C
+  ];
+  913 [
+    name=YJL187C
+  ];
+  914 [
+    name=YOR115C
+  ];
+  915 [
+    name=YKR022C
+  ];
+  916 [
+    name=YDR386W
+  ];
+  917 [
+    name=YHR187W
+  ];
+  918 [
+    name=YBR131W
+  ];
+  919 [
+    name=YDR099W
+  ];
+  920 [
+    name=YJR091C
+  ];
+  921 [
+    name=YDR162C
+  ];
+  922 [
+    name=YLR098C
+  ];
+  923 [
+    name=YDR479C
+  ];
+  924 [
+    name=YOL083W
+  ];
+  925 [
+    name=YOR174W
+  ];
+  926 [
+    name=YER151C
+  ];
+  927 [
+    name=YGR188C
+  ];
+  928 [
+    name=YKR084C
+  ];
+  929 [
+    name=YJR010W
+  ];
+  930 [
+    name=YBL023C
+  ];
+  931 [
+    name=YKL025C
+  ];
+  932 [
+    name=YJL112W
+  ];
+  933 [
+    name=YLR321C
+  ];
+  934 [
+    name=YGR134W
+  ];
+  935 [
+    name=YPL208W
+  ];
+  936 [
+    name=YER125W
+  ];
+  937 [
+    name=YJL218W
+  ];
+  938 [
+    name=YDR020C
+  ];
+  939 [
+    name=YOR380W
+  ];
+  940 [
+    name=YPR051W
+  ];
+  941 [
+    name=YNL041C
+  ];
+  942 [
+    name=YDR383C
+  ];
+  943 [
+    name=YKL061W
+  ];
+  944 [
+    name=YGL175C
+  ];
+  945 [
+    name=YDR469W
+  ];
+  946 [
+    name=YAL049C
+  ];
+  947 [
+    name=YNL025C
+  ];
+  948 [
+    name=YDR388W
+  ];
+  949 [
+    name=YIL103W
+  ];
+  950 [
+    name=YMR182C
+  ];
+  951 [
+    name=YOR178C
+  ];
+  952 [
+    name=YDR416W
+  ];
+  953 [
+    name=YPL002C
+  ];
+  954 [
+    name=YDR489W
+  ];
+  955 [
+    name=YGR201C
+  ];
+  956 [
+    name=YIL119C
+  ];
+  957 [
+    name=YOR185C
+  ];
+  958 [
+    name=YER177W
+  ];
+  959 [
+    name=YJR112W
+  ];
+  960 [
+    name=YBR247C
+  ];
+  961 [
+    name=YDR140W
+  ];
+  962 [
+    name=YDR098C
+  ];
+  963 [
+    name=YBR170C
+  ];
+  964 [
+    name=YNL032W
+  ];
+  965 [
+    name=YNL258C
+  ];
+  966 [
+    name=YDL022W
+  ];
+  967 [
+    name=YMR042W
+  ];
+  968 [
+    name=YPL037C
+  ];
+  969 [
+    name=YGL223C
+  ];
+  970 [
+    name=YPL065W
+  ];
+  971 [
+    name=YDR532C
+  ];
+  972 [
+    name=YPL069C
+  ];
+  973 [
+    name=YFL010C
+  ];
+  974 [
+    name=YDR428C
+  ];
+  975 [
+    name=YJL069C
+  ];
+  976 [
+    name=YOL139C
+  ];
+  977 [
+    name=YER021W
+  ];
+  978 [
+    name=YGL134W
+  ];
+  979 [
+    name=YKL020C
+  ];
+  980 [
+    name=YKL033W
+  ];
+  981 [
+    name=YHL009C
+  ];
+  982 [
+    name=YJL103C
+  ];
+  983 [
+    name=YMR168C
+  ];
+  984 [
+    name=YPR093C
+  ];
+  985 [
+    name=YDR424C
+  ];
+  986 [
+    name=YMR095C
+  ];
+  987 [
+    name=YLR206W
+  ];
+  988 [
+    name=YMR032W
+  ];
+  989 [
+    name=YGR178C
+  ];
+  990 [
+    name=YOL082W
+  ];
+  991 [
+    name=YHR122W
+  ];
+  992 [
+    name=YNL314W
+  ];
+  993 [
+    name=YKR083C
+  ];
+  994 [
+    name=YJL065C
+  ];
+  995 [
+    name=YPL003W
+  ];
+  996 [
+    name=YOR043W
+  ];
+  997 [
+    name=YGR239C
+  ];
+  998 [
+    name=YPL228W
+  ];
+  999 [
+    name=YHR160C
+  ];
+  1000 [
+    name=YDR259C
+  ];
+  1001 [
+    name=YBR186W
+  ];
+  1002 [
+    name=YLR405W
+  ];
+  1003 [
+    name=YGR077C
+  ];
+  1004 [
+    name=YGL250W
+  ];
+  1005 [
+    name=YHR171W
+  ];
+  1006 [
+    name=YGR209C
+  ];
+  1007 [
+    name=YER019W
+  ];
+  1008 [
+    name=YML095C
+  ];
+  1009 [
+    name=YPL004C
+  ];
+  1010 [
+    name=YNL199C
+  ];
+  1011 [
+    name=YBR133C
+  ];
+  1012 [
+    name=YDR229W
+  ];
+  1013 [
+    name=YOR042W
+  ];
+  1014 [
+    name=YOR324C
+  ];
+  1015 [
+    name=YOR138C
+  ];
+  1016 [
+    name=YDL134C
+  ];
+  1017 [
+    name=YLR417W
+  ];
+  1018 [
+    name=YOL070C
+  ];
+  1019 [
+    name=YFL059W
+  ];
+  1020 [
+    name=YMR070W
+  ];
+  1021 [
+    name=YJL047C
+  ];
+  1022 [
+    name=YDR244W
+  ];
+  1023 [
+    name=YDL013W
+  ];
+  1024 [
+    name=YDR423C
+  ];
+  1025 [
+    name=YHR115C
+  ];
+  1026 [
+    name=YNL116W
+  ];
+  1027 [
+    name=YBR103W
+  ];
+  1028 [
+    name=YKR059W
+  ];
+  1029 [
+    name=YJL138C
+  ];
+  1030 [
+    name=YPR160W
+  ];
+  1031 [
+    name=YDR429C
+  ];
+  1032 [
+    name=YAR007C
+  ];
+  1033 [
+    name=YKL068W
+  ];
+  1034 [
+    name=YMR017W
+  ];
+  1035 [
+    name=YHR185C
+  ];
+  1036 [
+    name=YNL225C
+  ];
+  1037 [
+    name=YGL172W
+  ];
+  1038 [
+    name=YMR205C
+  ];
+  1039 [
+    name=YOR123C
+  ];
+  1040 [
+    name=YLR270W
+  ];
+  1041 [
+    name=YLR117C
+  ];
+  1042 [
+    name=YOL135C
+  ];
+  1043 [
+    name=YOR299W
+  ];
+  1044 [
+    name=YGR241C
+  ];
+  1045 [
+    name=YGR211W
+  ];
+  1046 [
+    name=YHR161C
+  ];
+  1047 [
+    name=YGR010W
+  ];
+  1048 [
+    name=YER159C
+  ];
+  1049 [
+    name=YDR465C
+  ];
+  1050 [
+    name=YLR404W
+  ];
+  1051 [
+    name=YMR139W
+  ];
+  1052 [
+    name=YJR093C
+  ];
+  1053 [
+    name=YDR472W
+  ];
+  1054 [
+    name=YDR527W
+  ];
+  1055 [
+    name=YDL188C
+  ];
+  1056 [
+    name=YKL171W
+  ];
+  1057 [
+    name=YNR052C
+  ];
+  1058 [
+    name=YLR368W
+  ];
+  1059 [
+    name=YDL126C
+  ];
+  1060 [
+    name=YOR232W
+  ];
+  1061 [
+    name=YPR182W
+  ];
+  1062 [
+    name=YPR152C
+  ];
+  1063 [
+    name=YDR189W
+  ];
+  1064 [
+    name=YBL060W
+  ];
+  1065 [
+    name=YBR055C
+  ];
+  1066 [
+    name=YER144C
+  ];
+  1067 [
+    name=YDR192C
+  ];
+  1068 [
+    name=YLR397C
+  ];
+  1069 [
+    name=YMR186W
+  ];
+  1070 [
+    name=YNR032CA
+  ];
+  1071 [
+    name=YMR270C
+  ];
+  1072 [
+    name=YIL132C
+  ];
+  1073 [
+    name=YBL071WA
+  ];
+  1074 [
+    name=YJL151C
+  ];
+  1075 [
+    name=YPL184C
+  ];
+  1076 [
+    name=YMR055C
+  ];
+  1077 [
+    name=YML011C
+  ];
+  1078 [
+    name=YER090W
+  ];
+  1079 [
+    name=YPL001W
+  ];
+  1080 [
+    name=YJR009C
+  ];
+  1081 [
+    name=YJL036W
+  ];
+  1082 [
+    name=YDR016C
+  ];
+  1083 [
+    name=YLR447C
+  ];
+  1084 [
+    name=YOL116W
+  ];
+  1085 [
+    name=YNL307C
+  ];
+  1086 [
+    name=YKL151C
+  ];
+  1087 [
+    name=YCR030C
+  ];
+  1088 [
+    name=YDL005C
+  ];
+  1089 [
+    name=YBR278W
+  ];
+  1090 [
+    name=YCL039W
+  ];
+  1091 [
+    name=YMR258C
+  ];
+  1092 [
+    name=YPR028W
+  ];
+  1093 [
+    name=YDR448W
+  ];
+  1094 [
+    name=YKR071C
+  ];
+  1095 [
+    name=YGR232W
+  ];
+  1096 [
+    name=YNL007C
+  ];
+  1097 [
+    name=YDL092W
+  ];
+  1098 [
+    name=YOR032C
+  ];
+  1099 [
+    name=YPR068C
+  ];
+  1100 [
+    name=YIR033W
+  ];
+  1101 [
+    name=YGL244W
+  ];
+  1102 [
+    name=YAL041W
+  ];
+  1103 [
+    name=YPR105C
+  ];
+  1104 [
+    name=YGR233C
+  ];
+  1105 [
+    name=YKL001C
+  ];
+  1106 [
+    name=YGR146C
+  ];
+  1107 [
+    name=YOR359W
+  ];
+  1108 [
+    name=YOR197W
+  ];
+  1109 [
+    name=YOR355W
+  ];
+  1110 [
+    name=YCR065W
+  ];
+  1111 [
+    name=YDR123C
+  ];
+  1112 [
+    name=YLR212C
+  ];
+  1113 [
+    name=YAR035W
+  ];
+  1114 [
+    name=YER062C
+  ];
+  1115 [
+    name=YNR010W
+  ];
+  1116 [
+    name=YMR223W
+  ];
+  1117 [
+    name=YOR370C
+  ];
+  1118 [
+    name=YKL088W
+  ];
+  1119 [
+    name=YJL184W
+  ];
+  1120 [
+    name=YLR258W
+  ];
+  1121 [
+    name=YGR158C
+  ];
+  1122 [
+    name=YNL091W
+  ];
+  1123 [
+    name=YJL157C
+  ];
+  1124 [
+    name=YLR146C
+  ];
+  1125 [
+    name=YEL048C
+  ];
+  1126 [
+    name=YML099C
+  ];
+  1127 [
+    name=YCL056C
+  ];
+  1128 [
+    name=YOR264W
+  ];
+  1129 [
+    name=YER070W
+  ];
+  1130 [
+    name=YNR029C
+  ];
+  1131 [
+    name=YBR222C
+  ];
+  1132 [
+    name=YMR316CB
+  ];
+  1133 [
+    name=YMR288W
+  ];
+  1134 [
+    name=YBL058W
+  ];
+  1135 [
+    name=YBR273C
+  ];
+  1136 [
+    name=YNL312W
+  ];
+  1137 [
+    name=YER047C
+  ];
+  1138 [
+    name=YDR146C
+  ];
+  1139 [
+    name=YLR017W
+  ];
+  1140 [
+    name=YKL183W
+  ];
+  1141 [
+    name=YBL093C
+  ];
+  1142 [
+    name=YDL106C
+  ];
+  1143 [
+    name=YBR284W
+  ];
+  1144 [
+    name=YOL130W
+  ];
+  1145 [
+    name=YBL014C
+  ];
+  1146 [
+    name=YHR084W
+  ];
+  1147 [
+    name=YHR098C
+  ];
+  1148 [
+    name=YER059W
+  ];
+  1149 [
+    name=YER099C
+  ];
+  1150 [
+    name=YPL178W
+  ];
+  1151 [
+    name=YDR292C
+  ];
+  1152 [
+    name=YLR072W
+  ];
+  1153 [
+    name=YCR007C
+  ];
+  1154 [
+    name=YLR223C
+  ];
+  1155 [
+    name=YNL290W
+  ];
+  1156 [
+    name=YMR043W
+  ];
+  1157 [
+    name=YJR074W
+  ];
+  1158 [
+    name=YER025W
+  ];
+  1159 [
+    name=YDR323C
+  ];
+  1160 [
+    name=YHL011C
+  ];
+  1161 [
+    name=YHL012W
+  ];
+  1162 [
+    name=YNR004W
+  ];
+  1163 [
+    name=YMR261C
+  ];
+  1164 [
+    name=YKL135C
+  ];
+  1165 [
+    name=YML108W
+  ];
+  1166 [
+    name=YKL015W
+  ];
+  1167 [
+    name=YFR043C
+  ];
+  1168 [
+    name=YER174C
+  ];
+  1169 [
+    name=YIL050W
+  ];
+  1170 [
+    name=YPL203W
+  ];
+  1171 [
+    name=YBR289W
+  ];
+  1172 [
+    name=YDR330W
+  ];
+  1173 [
+    name=YHR102W
+  ];
+  1174 [
+    name=YBR108W
+  ];
+  1175 [
+    name=YJR127C
+  ];
+  1176 [
+    name=YBL091C
+  ];
+  1177 [
+    name=YNL118C
+  ];
+  1178 [
+    name=YEL012W
+  ];
+  1179 [
+    name=YOL148C
+  ];
+  1180 [
+    name=YPR022C
+  ];
+  1181 [
+    name=YMR048W
+  ];
+  1182 [
+    name=YNL267W
+  ];
+  1183 [
+    name=YLR243W
+  ];
+  1184 [
+    name=YMR315W
+  ];
+  1185 [
+    name=YBR156C
+  ];
+  1186 [
+    name=YDR092W
+  ];
+  1187 [
+    name=YNL223W
+  ];
+  1188 [
+    name=YNL127W
+  ];
+  1189 [
+    name=YFL024C
+  ];
+  1190 [
+    name=YER038C
+  ];
+  1191 [
+    name=YDL029W
+  ];
+  1192 [
+    name=YOL001W
+  ];
+  1193 [
+    name=YKR072C
+  ];
+  1194 [
+    name=YHR158C
+  ];
+  1195 [
+    name=YPL219W
+  ];
+  1196 [
+    name=YGL170C
+  ];
+  1197 [
+    name=YML056C
+  ];
+  1198 [
+    name=YCR106W
+  ];
+  1199 [
+    name=YER071C
+  ];
+  1200 [
+    name=YPL240C
+  ];
+  1201 [
+    name=YKR099W
+  ];
+  1202 [
+    name=YDR245W
+  ];
+  1203 [
+    name=YJL070C
+  ];
+  1204 [
+    name=YJL125C
+  ];
+  1205 [
+    name=YGR133W
+  ];
+  1206 [
+    name=YPR178W
+  ];
+  1207 [
+    name=YPL190C
+  ];
+  1208 [
+    name=YJL041W
+  ];
+  1209 [
+    name=YBR198C
+  ];
+  1210 [
+    name=YER149C
+  ];
+  1211 [
+    name=YOL069W
+  ];
+  1212 [
+    name=YDL070W
+  ];
+  1213 [
+    name=YOR005C
+  ];
+  1214 [
+    name=YGR003W
+  ];
+  1215 [
+    name=YDR113C
+  ];
+  1216 [
+    name=YPR171W
+  ];
+  1217 [
+    name=YML114C
+  ];
+  1218 [
+    name=YDR152W
+  ];
+  1219 [
+    name=YKL058W
+  ];
+  1220 [
+    name=YLR135W
+  ];
+  1221 [
+    name=YGR218W
+  ];
+  1222 [
+    name=YDL235C
+  ];
+  1223 [
+    name=YDR076W
+  ];
+  1224 [
+    name=YML112W
+  ];
+  1225 [
+    name=YLR024C
+  ];
+  1226 [
+    name=YHR066W
+  ];
+  1227 [
+    name=YNR039C
+  ];
+  1228 [
+    name=YBL035C
+  ];
+  1229 [
+    name=YGL079W
+  ];
+  1230 [
+    name=YBR152W
+  ];
+  1231 [
+    name=YAL005C
+  ];
+  1232 [
+    name=YJL013C
+  ];
+  1233 [
+    name=YOL021C
+  ];
+  1234 [
+    name=YBR030W
+  ];
+  1235 [
+    name=YDR312W
+  ];
+  1236 [
+    name=YOR347C
+  ];
+  1237 [
+    name=YPL269W
+  ];
+  1238 [
+    name=YGL096W
+  ];
+  1239 [
+    name=YOR391C
+  ];
+  1240 [
+    name=YNL218W
+  ];
+  1241 [
+    name=YFL029C
+  ];
+  1242 [
+    name=YHR033W
+  ];
+  1243 [
+    name=YER026C
+  ];
+  1244 [
+    name=YLL019C
+  ];
+  1245 [
+    name=YER118C
+  ];
+  1246 [
+    name=YEL029C
+  ];
+  1247 [
+    name=YNL243W
+  ];
+  1248 [
+    name=YDL066W
+  ];
+  1249 [
+    name=YJR130C
+  ];
+  1250 [
+    name=YLR273C
+  ];
+  1251 [
+    name=YER043C
+  ];
+  1252 [
+    name=YDR124W
+  ];
+  1253 [
+    name=YGL015C
+  ];
+  1254 [
+    name=YFR002W
+  ];
+  1255 [
+    name=YDL025C
+  ];
+  1256 [
+    name=YDL056W
+  ];
+  1257 [
+    name=YDR216W
+  ];
+  1258 [
+    name=YDR421W
+  ];
+  1259 [
+    name=YML022W
+  ];
+  1260 [
+    name=YGL237C
+  ];
+  1261 [
+    name=YOL107W
+  ];
+  1262 [
+    name=YJL100W
+  ];
+  1263 [
+    name=YFL042C
+  ];
+  1264 [
+    name=YHR036W
+  ];
+  1265 [
+    name=YLR266C
+  ];
+  1266 [
+    name=YMR181C
+  ];
+  1267 [
+    name=YER130C
+  ];
+  1268 [
+    name=YDR273W
+  ];
+  1269 [
+    name=YDR308C
+  ];
+  1270 [
+    name=YPL235W
+  ];
+  1271 [
+    name=YIR025W
+  ];
+  1272 [
+    name=YDR363WA
+  ];
+  1273 [
+    name=YOL067C
+  ];
+  1274 [
+    name=YGR125W
+  ];
+  1275 [
+    name=YKR064W
+  ];
+  1276 [
+    name=YNL239W
+  ];
+  1277 [
+    name=YPL047W
+  ];
+
+  665 -- 0;
+  131 -- 0;
+  785 -- 0;
+  905 -- 1;
+  906 -- 2;
+  131 -- 3;
+  907 -- 4;
+  908 -- 5;
+  909 -- 0;
+  492 -- 0;
+  132 -- 0;
+  43 -- 0;
+  506 -- 0;
+  77 -- 0;
+  131 -- 6;
+  910 -- 7;
+  911 -- 0;
+  668 -- 8;
+  76 -- 0;
+  603 -- 9;
+  110 -- 10;
+  43 -- 11;
+  137 -- 12;
+  13 -- 13;
+  131 -- 14;
+  912 -- 15;
+  668 -- 0;
+  481 -- 0;
+  42 -- 0;
+  913 -- 16;
+  17 -- 17;
+  603 -- 18;
+  540 -- 19;
+  914 -- 20;
+  21 -- 21;
+  22 -- 22;
+  905 -- 23;
+  497 -- 24;
+  131 -- 25;
+  38 -- 26;
+  915 -- 27;
+  28 -- 28;
+  916 -- 29;
+  30 -- 30;
+  917 -- 31;
+  32 -- 32;
+  33 -- 33;
+  34 -- 34;
+  745 -- 35;
+  131 -- 36;
+  665 -- 37;
+  38 -- 38;
+  137 -- 39;
+  131 -- 20;
+  497 -- 40;
+  41 -- 41;
+  42 -- 42;
+  43 -- 43;
+  665 -- 40;
+  59 -- 44;
+  585 -- 45;
+  134 -- 46;
+  59 -- 47;
+  918 -- 45;
+  137 -- 48;
+  49 -- 38;
+  919 -- 50;
+  920 -- 51;
+  921 -- 52;
+  141 -- 53;
+  54 -- 54;
+  922 -- 55;
+  923 -- 53;
+  924 -- 56;
+  181 -- 57;
+  925 -- 58;
+  59 -- 59;
+  60 -- 60;
+  925 -- 61;
+  414 -- 62;
+  236 -- 63;
+  926 -- 64;
+  927 -- 65;
+  928 -- 66;
+  451 -- 67;
+  512 -- 68;
+  832 -- 0;
+  929 -- 0;
+  930 -- 0;
+  105 -- 0;
+  931 -- 0;
+  932 -- 0;
+  176 -- 0;
+  933 -- 0;
+  69 -- 69;
+  925 -- 70;
+  71 -- 59;
+  934 -- 72;
+  935 -- 73;
+  936 -- 74;
+  74 -- 59;
+  937 -- 0;
+  532 -- 0;
+  181 -- 16;
+  695 -- 75;
+  938 -- 76;
+  77 -- 77;
+  939 -- 55;
+  940 -- 78;
+  695 -- 55;
+  695 -- 79;
+  941 -- 80;
+  942 -- 81;
+  695 -- 82;
+  510 -- 62;
+  943 -- 61;
+  695 -- 83;
+  695 -- 84;
+  477 -- 85;
+  944 -- 86;
+  292 -- 87;
+  945 -- 88;
+  733 -- 89;
+  614 -- 90;
+  946 -- 91;
+  947 -- 91;
+  948 -- 91;
+  131 -- 92;
+  93 -- 77;
+  487 -- 94;
+  948 -- 95;
+  949 -- 96;
+  478 -- 97;
+  98 -- 40;
+  941 -- 75;
+  131 -- 99;
+  948 -- 100;
+  950 -- 95;
+  951 -- 101;
+  932 -- 99;
+  852 -- 102;
+  137 -- 103;
+  481 -- 104;
+  105 -- 34;
+  668 -- 106;
+  181 -- 107;
+  923 -- 108;
+  645 -- 109;
+  215 -- 91;
+  695 -- 40;
+  952 -- 40;
+  953 -- 110;
+  954 -- 111;
+  389 -- 112;
+  172 -- 113;
+  955 -- 114;
+  757 -- 115;
+  116 -- 74;
+  956 -- 117;
+  695 -- 118;
+  733 -- 119;
+  120 -- 7;
+  957 -- 121;
+  122 -- 122;
+  137 -- 57;
+  957 -- 123;
+  481 -- 124;
+  905 -- 125;
+  137 -- 53;
+  126 -- 126;
+  866 -- 127;
+  958 -- 50;
+  959 -- 128;
+  960 -- 129;
+  957 -- 130;
+  131 -- 131;
+  132 -- 132;
+  135 -- 133;
+  76 -- 76;
+  134 -- 134;
+  135 -- 135;
+  481 -- 136;
+  137 -- 38;
+  961 -- 138;
+  139 -- 41;
+  962 -- 140;
+  603 -- 123;
+  141 -- 38;
+  668 -- 55;
+  142 -- 142;
+  668 -- 61;
+  143 -- 38;
+  137 -- 137;
+  957 -- 67;
+  963 -- 144;
+  178 -- 145;
+  964 -- 146;
+  965 -- 147;
+  736 -- 148;
+  532 -- 149;
+  922 -- 37;
+  833 -- 150;
+  151 -- 137;
+  152 -- 137;
+  153 -- 137;
+  154 -- 137;
+  966 -- 106;
+  155 -- 20;
+  156 -- 137;
+  967 -- 157;
+  490 -- 158;
+  330 -- 159;
+  492 -- 160;
+  389 -- 161;
+  695 -- 162;
+  968 -- 163;
+  164 -- 164;
+  442 -- 165;
+  172 -- 37;
+  695 -- 37;
+  695 -- 166;
+  695 -- 167;
+  695 -- 168;
+  969 -- 169;
+  941 -- 169;
+  695 -- 27;
+  953 -- 10;
+  970 -- 10;
+  757 -- 70;
+  971 -- 70;
+  695 -- 170;
+  695 -- 70;
+  972 -- 0;
+  973 -- 0;
+  757 -- 0;
+  692 -- 171;
+  695 -- 0;
+  974 -- 0;
+  285 -- 0;
+  172 -- 0;
+  172 -- 172;
+  173 -- 173;
+  176 -- 174;
+  975 -- 175;
+  176 -- 176;
+  177 -- 177;
+  178 -- 178;
+  976 -- 179;
+  180 -- 180;
+  105 -- 105;
+  181 -- 181;
+  977 -- 182;
+  978 -- 183;
+  160 -- 160;
+  931 -- 184;
+  185 -- 89;
+  186 -- 59;
+  532 -- 152;
+  151 -- 141;
+  449 -- 187;
+  979 -- 188;
+  980 -- 189;
+  665 -- 84;
+  909 -- 190;
+  757 -- 58;
+  191 -- 137;
+  192 -- 27;
+  200 -- 193;
+  194 -- 38;
+  668 -- 195;
+  196 -- 196;
+  580 -- 0;
+  492 -- 7;
+  28 -- 0;
+  478 -- 197;
+  569 -- 0;
+  22 -- 0;
+  981 -- 0;
+  21 -- 0;
+  47 -- 0;
+  982 -- 198;
+  199 -- 77;
+  497 -- 25;
+  983 -- 200;
+  532 -- 201;
+  202 -- 181;
+  352 -- 46;
+  203 -- 59;
+  931 -- 45;
+  204 -- 137;
+  984 -- 205;
+  206 -- 206;
+  366 -- 103;
+  985 -- 207;
+  293 -- 208;
+  293 -- 209;
+  986 -- 209;
+  987 -- 210;
+  211 -- 211;
+  988 -- 212;
+  213 -- 213;
+  606 -- 190;
+  989 -- 214;
+  988 -- 215;
+  986 -- 106;
+  716 -- 216;
+  266 -- 174;
+  269 -- 217;
+  990 -- 153;
+  939 -- 218;
+  442 -- 218;
+  991 -- 219;
+  220 -- 77;
+  221 -- 38;
+  992 -- 222;
+  993 -- 223;
+  665 -- 224;
+  994 -- 225;
+  352 -- 226;
+  449 -- 224;
+  995 -- 227;
+  996 -- 228;
+  625 -- 222;
+  352 -- 229;
+  905 -- 230;
+  905 -- 231;
+  931 -- 232;
+  233 -- 134;
+  389 -- 234;
+  997 -- 106;
+  998 -- 235;
+  939 -- 236;
+  442 -- 174;
+  733 -- 185;
+  695 -- 237;
+  656 -- 238;
+  695 -- 217;
+  952 -- 239;
+  733 -- 240;
+  999 -- 106;
+  1000 -- 241;
+  695 -- 242;
+  695 -- 243;
+  695 -- 244;
+  695 -- 245;
+  952 -- 216;
+  653 -- 246;
+  1001 -- 247;
+  740 -- 130;
+  1002 -- 248;
+  925 -- 249;
+  1003 -- 250;
+  986 -- 251;
+  252 -- 181;
+  253 -- 215;
+  925 -- 192;
+  1004 -- 254;
+  1005 -- 255;
+  1004 -- 256;
+  661 -- 57;
+  1004 -- 86;
+  986 -- 208;
+  366 -- 0;
+  513 -- 0;
+  521 -- 0;
+  527 -- 0;
+  295 -- 0;
+  523 -- 0;
+  284 -- 139;
+  269 -- 139;
+  904 -- 139;
+  444 -- 139;
+  295 -- 139;
+  986 -- 139;
+  521 -- 139;
+  267 -- 139;
+  266 -- 139;
+  606 -- 257;
+  695 -- 258;
+  389 -- 259;
+  695 -- 190;
+  1006 -- 260;
+  695 -- 261;
+  695 -- 262;
+  1007 -- 263;
+  909 -- 264;
+  1008 -- 265;
+  266 -- 266;
+  267 -- 267;
+  398 -- 268;
+  269 -- 269;
+  270 -- 270;
+  1009 -- 271;
+  1010 -- 272;
+  1011 -- 109;
+  260 -- 260;
+  513 -- 37;
+  1012 -- 273;
+  990 -- 37;
+  294 -- 274;
+  294 -- 275;
+  294 -- 30;
+  1013 -- 0;
+  444 -- 276;
+  294 -- 277;
+  294 -- 194;
+  278 -- 230;
+  1014 -- 279;
+  1012 -- 23;
+  1015 -- 116;
+  1016 -- 280;
+  294 -- 281;
+  936 -- 282;
+  368 -- 20;
+  936 -- 283;
+  1017 -- 110;
+  284 -- 284;
+  285 -- 285;
+  286 -- 267;
+  311 -- 287;
+  288 -- 269;
+  1018 -- 229;
+  290 -- 289;
+  290 -- 266;
+  295 -- 291;
+  693 -- 292;
+  293 -- 293;
+  294 -- 294;
+  1019 -- 293;
+  312 -- 293;
+  295 -- 295;
+  309 -- 296;
+  767 -- 297;
+  987 -- 288;
+  298 -- 266;
+  1013 -- 299;
+  1015 -- 300;
+  292 -- 292;
+  1009 -- 301;
+  936 -- 302;
+  1020 -- 303;
+  304 -- 294;
+  305 -- 305;
+  1021 -- 306;
+  1022 -- 307;
+  1009 -- 308;
+  309 -- 309;
+  310 -- 310;
+  311 -- 311;
+  312 -- 312;
+  1019 -- 312;
+  313 -- 313;
+  314 -- 137;
+  218 -- 76;
+  931 -- 230;
+  992 -- 315;
+  752 -- 316;
+  315 -- 55;
+  948 -- 317;
+  449 -- 318;
+  319 -- 137;
+  320 -- 294;
+  321 -- 213;
+  322 -- 213;
+  1023 -- 323;
+  324 -- 266;
+  325 -- 266;
+  326 -- 93;
+  1024 -- 58;
+  1025 -- 327;
+  1026 -- 327;
+  1005 -- 328;
+  740 -- 121;
+  329 -- 254;
+  740 -- 123;
+  513 -- 55;
+  661 -- 53;
+  1027 -- 330;
+  1028 -- 123;
+  1029 -- 123;
+  1030 -- 123;
+  331 -- 181;
+  722 -- 224;
+  986 -- 293;
+  1027 -- 332;
+  1031 -- 333;
+  1032 -- 334;
+  1027 -- 231;
+  1033 -- 299;
+  532 -- 314;
+  1034 -- 335;
+  986 -- 312;
+  1035 -- 336;
+  952 -- 337;
+  338 -- 292;
+  1036 -- 339;
+  389 -- 340;
+  695 -- 341;
+  954 -- 100;
+  510 -- 342;
+  757 -- 100;
+  695 -- 100;
+  695 -- 343;
+  443 -- 344;
+  695 -- 345;
+  653 -- 346;
+  442 -- 95;
+  292 -- 95;
+  695 -- 99;
+  347 -- 172;
+  1037 -- 341;
+  1038 -- 348;
+  695 -- 349;
+  951 -- 350;
+  924 -- 255;
+  965 -- 351;
+  160 -- 139;
+  176 -- 139;
+  139 -- 59;
+  645 -- 139;
+  625 -- 139;
+  922 -- 139;
+  937 -- 139;
+  532 -- 139;
+  139 -- 105;
+  415 -- 352;
+  923 -- 137;
+  936 -- 353;
+  1039 -- 354;
+  328 -- 255;
+  736 -- 355;
+  923 -- 154;
+  1040 -- 356;
+  357 -- 181;
+  532 -- 151;
+  1041 -- 216;
+  1042 -- 236;
+  214 -- 59;
+  358 -- 358;
+  919 -- 359;
+  415 -- 236;
+  988 -- 360;
+  1043 -- 361;
+  1044 -- 362;
+  1045 -- 363;
+  364 -- 364;
+  365 -- 365;
+  366 -- 366;
+  1046 -- 100;
+  1044 -- 100;
+  367 -- 294;
+  1044 -- 95;
+  1046 -- 95;
+  1047 -- 368;
+  368 -- 368;
+  513 -- 369;
+  952 -- 370;
+  1048 -- 371;
+  1049 -- 372;
+  1049 -- 373;
+  374 -- 164;
+  962 -- 374;
+  375 -- 38;
+  376 -- 38;
+  757 -- 377;
+  757 -- 231;
+  299 -- 74;
+  695 -- 231;
+  231 -- 172;
+  1050 -- 378;
+  1051 -- 229;
+  907 -- 379;
+  380 -- 294;
+  1052 -- 381;
+  606 -- 382;
+  1053 -- 20;
+  1054 -- 383;
+  1055 -- 280;
+  1056 -- 384;
+  1004 -- 173;
+  385 -- 266;
+  386 -- 269;
+  266 -- 0;
+  904 -- 0;
+  1057 -- 387;
+  1058 -- 72;
+  388 -- 294;
+  1009 -- 389;
+  444 -- 0;
+  269 -- 0;
+  990 -- 390;
+  1004 -- 323;
+  987 -- 326;
+  391 -- 269;
+  1059 -- 392;
+  757 -- 170;
+  74 -- 74;
+  11 -- 11;
+  510 -- 171;
+  0 -- 0;
+  1060 -- 0;
+  971 -- 393;
+  695 -- 384;
+  944 -- 0;
+  695 -- 394;
+  172 -- 2;
+  389 -- 389;
+  952 -- 231;
+  395 -- 172;
+  397 -- 139;
+  397 -- 0;
+  396 -- 224;
+  397 -- 397;
+  1061 -- 398;
+  395 -- 295;
+  397 -- 395;
+  648 -- 148;
+  1062 -- 399;
+  648 -- 394;
+  716 -- 393;
+  105 -- 36;
+  1063 -- 149;
+  1064 -- 400;
+  1065 -- 401;
+  269 -- 242;
+  1009 -- 402;
+  1020 -- 403;
+  311 -- 0;
+  313 -- 0;
+  1066 -- 210;
+  218 -- 59;
+  404 -- 172;
+  1067 -- 405;
+  1068 -- 406;
+  294 -- 137;
+  1020 -- 407;
+  990 -- 23;
+  904 -- 121;
+  1031 -- 408;
+  740 -- 67;
+  409 -- 294;
+  211 -- 139;
+  366 -- 139;
+  527 -- 139;
+  1001 -- 139;
+  936 -- 410;
+  936 -- 411;
+  1033 -- 291;
+  767 -- 412;
+  421 -- 413;
+  510 -- 414;
+  1051 -- 415;
+  1069 -- 416;
+  695 -- 417;
+  941 -- 315;
+  695 -- 395;
+  695 -- 249;
+  941 -- 418;
+  1070 -- 419;
+  971 -- 40;
+  1071 -- 420;
+  421 -- 421;
+  939 -- 0;
+  1072 -- 200;
+  939 -- 113;
+  668 -- 307;
+  1073 -- 422;
+  389 -- 308;
+  936 -- 423;
+  1074 -- 12;
+  424 -- 352;
+  425 -- 89;
+  352 -- 161;
+  528 -- 345;
+  1075 -- 426;
+  494 -- 427;
+  1076 -- 428;
+  958 -- 359;
+  497 -- 429;
+  1077 -- 151;
+  1078 -- 430;
+  935 -- 338;
+  936 -- 431;
+  936 -- 432;
+  1079 -- 433;
+  1008 -- 434;
+  310 -- 0;
+  988 -- 435;
+  436 -- 313;
+  437 -- 313;
+  312 -- 208;
+  312 -- 209;
+  1019 -- 209;
+  311 -- 139;
+  313 -- 139;
+  1019 -- 139;
+  396 -- 311;
+  1080 -- 438;
+  625 -- 0;
+  1081 -- 439;
+  440 -- 137;
+  1082 -- 223;
+  187 -- 27;
+  645 -- 0;
+  1044 -- 441;
+  1046 -- 442;
+  443 -- 443;
+  442 -- 442;
+  1017 -- 10;
+  444 -- 444;
+  767 -- 445;
+  603 -- 446;
+  447 -- 447;
+  1083 -- 448;
+  1046 -- 210;
+  1010 -- 245;
+  1084 -- 449;
+  1044 -- 210;
+  1084 -- 174;
+  695 -- 113;
+  992 -- 0;
+  60 -- 0;
+  936 -- 0;
+  948 -- 282;
+  925 -- 450;
+  1085 -- 0;
+  706 -- 0;
+  449 -- 449;
+  1086 -- 139;
+  285 -- 139;
+  939 -- 451;
+  452 -- 442;
+  254 -- 254;
+  989 -- 95;
+  1020 -- 453;
+  294 -- 143;
+  454 -- 366;
+  1020 -- 455;
+  1020 -- 456;
+  1087 -- 362;
+  457 -- 294;
+  1014 -- 458;
+  733 -- 0;
+  971 -- 7;
+  952 -- 459;
+  695 -- 460;
+  1036 -- 461;
+  973 -- 462;
+  1088 -- 75;
+  695 -- 463;
+  695 -- 464;
+  1089 -- 225;
+  989 -- 465;
+  1020 -- 399;
+  1000 -- 222;
+  656 -- 466;
+  199 -- 27;
+  695 -- 387;
+  467 -- 467;
+  224 -- 131;
+  468 -- 294;
+  1090 -- 469;
+  395 -- 269;
+  395 -- 176;
+  1091 -- 470;
+  495 -- 471;
+  1092 -- 201;
+  492 -- 472;
+  473 -- 137;
+  1093 -- 113;
+  474 -- 27;
+  948 -- 474;
+  475 -- 38;
+  490 -- 476;
+  475 -- 475;
+  1093 -- 27;
+  981 -- 477;
+  47 -- 47;
+  490 -- 275;
+  490 -- 30;
+  1093 -- 478;
+  478 -- 47;
+  167 -- 145;
+  905 -- 478;
+  1093 -- 18;
+  1093 -- 168;
+  479 -- 38;
+  480 -- 480;
+  481 -- 481;
+  495 -- 482;
+  913 -- 401;
+  483 -- 483;
+  495 -- 484;
+  490 -- 274;
+  490 -- 485;
+  47 -- 44;
+  495 -- 486;
+  487 -- 487;
+  490 -- 488;
+  490 -- 196;
+  489 -- 489;
+  550 -- 146;
+  490 -- 490;
+  1094 -- 491;
+  492 -- 492;
+  275 -- 38;
+  490 -- 281;
+  490 -- 49;
+  1093 -- 165;
+  665 -- 478;
+  478 -- 478;
+  473 -- 473;
+  493 -- 490;
+  1093 -- 23;
+  1095 -- 494;
+  668 -- 495;
+  1096 -- 496;
+  497 -- 497;
+  1093 -- 40;
+  1097 -- 498;
+  490 -- 194;
+  490 -- 221;
+  1093 -- 199;
+  196 -- 30;
+  499 -- 490;
+  500 -- 38;
+  479 -- 26;
+  501 -- 501;
+  1098 -- 18;
+  502 -- 490;
+  1099 -- 503;
+  668 -- 504;
+  1100 -- 196;
+  1101 -- 192;
+  452 -- 47;
+  1102 -- 505;
+  506 -- 506;
+  1100 -- 476;
+  507 -- 47;
+  1103 -- 0;
+  508 -- 495;
+  947 -- 0;
+  509 -- 490;
+  490 -- 482;
+  490 -- 201;
+  487 -- 0;
+  932 -- 510;
+  652 -- 171;
+  59 -- 0;
+  199 -- 160;
+  1104 -- 504;
+  1105 -- 36;
+  699 -- 477;
+  644 -- 199;
+  937 -- 477;
+  919 -- 511;
+  1106 -- 512;
+  1107 -- 512;
+  1108 -- 512;
+  996 -- 91;
+  1109 -- 512;
+  1110 -- 512;
+  987 -- 512;
+  1111 -- 512;
+  348 -- 348;
+  513 -- 513;
+  1086 -- 513;
+  513 -- 284;
+  513 -- 366;
+  513 -- 444;
+  514 -- 294;
+  1012 -- 515;
+  1057 -- 516;
+  269 -- 84;
+  1009 -- 84;
+  900 -- 409;
+  900 -- 517;
+  518 -- 515;
+  900 -- 519;
+  900 -- 137;
+  1112 -- 520;
+  266 -- 130;
+  521 -- 521;
+  1056 -- 522;
+  1023 -- 254;
+  523 -- 523;
+  288 -- 50;
+  288 -- 244;
+  743 -- 524;
+  288 -- 242;
+  525 -- 525;
+  850 -- 526;
+  761 -- 207;
+  1057 -- 527;
+  451 -- 284;
+  743 -- 528;
+  1113 -- 529;
+  530 -- 530;
+  93 -- 93;
+  743 -- 55;
+  531 -- 490;
+  909 -- 451;
+  668 -- 532;
+  533 -- 495;
+  534 -- 495;
+  451 -- 77;
+  535 -- 495;
+  900 -- 536;
+  537 -- 537;
+  538 -- 59;
+  932 -- 516;
+  1114 -- 290;
+  933 -- 513;
+  924 -- 524;
+  539 -- 134;
+  540 -- 77;
+  1115 -- 512;
+  1116 -- 512;
+  59 -- 55;
+  604 -- 541;
+  542 -- 137;
+  214 -- 47;
+  1117 -- 543;
+  241 -- 76;
+  933 -- 138;
+  544 -- 75;
+  545 -- 137;
+  1118 -- 546;
+  1119 -- 547;
+  930 -- 272;
+  507 -- 59;
+  792 -- 548;
+  549 -- 134;
+  1120 -- 13;
+  964 -- 550;
+  933 -- 497;
+  980 -- 551;
+  1121 -- 497;
+  877 -- 478;
+  1122 -- 552;
+  900 -- 553;
+  554 -- 495;
+  695 -- 555;
+  743 -- 117;
+  1123 -- 505;
+  556 -- 462;
+  872 -- 518;
+  557 -- 116;
+  495 -- 326;
+  1051 -- 46;
+  558 -- 495;
+  1093 -- 100;
+  559 -- 495;
+  695 -- 560;
+  561 -- 495;
+  562 -- 27;
+  908 -- 272;
+  563 -- 34;
+  752 -- 564;
+  716 -- 516;
+  1051 -- 161;
+  1077 -- 565;
+  1124 -- 163;
+  490 -- 279;
+  490 -- 388;
+  566 -- 495;
+  1125 -- 567;
+  733 -- 425;
+  914 -- 568;
+  569 -- 569;
+  695 -- 507;
+  1126 -- 0;
+  514 -- 490;
+  936 -- 570;
+  743 -- 266;
+  490 -- 380;
+  1093 -- 571;
+  1127 -- 572;
+  573 -- 573;
+  743 -- 574;
+  767 -- 575;
+  1045 -- 547;
+  1128 -- 131;
+  1005 -- 576;
+  588 -- 144;
+  706 -- 577;
+  1129 -- 578;
+  1130 -- 579;
+  1131 -- 52;
+  580 -- 580;
+  1104 -- 218;
+  481 -- 410;
+  665 -- 581;
+  262 -- 75;
+  582 -- 582;
+  583 -- 583;
+  1132 -- 584;
+  1133 -- 585;
+  900 -- 275;
+  266 -- 111;
+  586 -- 586;
+  587 -- 587;
+  743 -- 291;
+  605 -- 291;
+  1134 -- 588;
+  850 -- 589;
+  1135 -- 375;
+  605 -- 590;
+  288 -- 288;
+  224 -- 224;
+  296 -- 296;
+  1136 -- 334;
+  1137 -- 308;
+  395 -- 311;
+  591 -- 487;
+  512 -- 77;
+  1138 -- 512;
+  1093 -- 337;
+  1117 -- 592;
+  1104 -- 457;
+  1139 -- 593;
+  594 -- 490;
+  1140 -- 595;
+  596 -- 490;
+  108 -- 38;
+  597 -- 490;
+  598 -- 490;
+  599 -- 490;
+  141 -- 103;
+  1141 -- 512;
+  1142 -- 512;
+  600 -- 490;
+  601 -- 490;
+  1143 -- 180;
+  1144 -- 291;
+  570 -- 254;
+  1145 -- 570;
+  1009 -- 602;
+  752 -- 288;
+  1146 -- 44;
+  716 -- 291;
+  722 -- 222;
+  69 -- 0;
+  904 -- 603;
+  1117 -- 418;
+  1146 -- 47;
+  743 -- 390;
+  603 -- 160;
+  743 -- 604;
+  201 -- 151;
+  201 -- 103;
+  1147 -- 605;
+  1148 -- 218;
+  318 -- 254;
+  900 -- 108;
+  299 -- 91;
+  1062 -- 606;
+  1149 -- 607;
+  513 -- 311;
+  1150 -- 608;
+  1151 -- 471;
+  1152 -- 609;
+  877 -- 610;
+  611 -- 335;
+  612 -- 612;
+  613 -- 613;
+  1153 -- 614;
+  1154 -- 615;
+  1100 -- 194;
+  1155 -- 273;
+  970 -- 110;
+  1156 -- 157;
+  367 -- 252;
+  1157 -- 272;
+  924 -- 525;
+  1158 -- 327;
+  733 -- 398;
+  1127 -- 106;
+  1159 -- 616;
+  1066 -- 0;
+  1056 -- 512;
+  937 -- 513;
+  532 -- 513;
+  1160 -- 617;
+  1088 -- 512;
+  1161 -- 512;
+  929 -- 451;
+  451 -- 59;
+  760 -- 451;
+  1093 -- 394;
+  477 -- 477;
+  618 -- 495;
+  515 -- 34;
+  695 -- 570;
+  1035 -- 619;
+  620 -- 495;
+  1162 -- 621;
+  622 -- 495;
+  395 -- 77;
+  1091 -- 589;
+  1163 -- 135;
+  623 -- 352;
+  930 -- 624;
+  625 -- 625;
+  980 -- 518;
+  1126 -- 518;
+  518 -- 187;
+  1033 -- 518;
+  449 -- 55;
+  922 -- 528;
+  532 -- 532;
+  1126 -- 626;
+  1164 -- 512;
+  627 -- 265;
+  1165 -- 628;
+  1050 -- 629;
+  490 -- 367;
+  630 -- 490;
+  631 -- 490;
+  695 -- 547;
+  1093 -- 272;
+  695 -- 632;
+  236 -- 129;
+  1126 -- 633;
+  1042 -- 634;
+  1166 -- 544;
+  1104 -- 528;
+  487 -- 451;
+  533 -- 490;
+  1051 -- 635;
+  421 -- 281;
+  1167 -- 604;
+  695 -- 478;
+  695 -- 480;
+  53 -- 38;
+  636 -- 450;
+  1098 -- 78;
+  637 -- 172;
+  1093 -- 525;
+  638 -- 495;
+  490 -- 246;
+  1168 -- 140;
+  1098 -- 352;
+  1051 -- 352;
+  639 -- 490;
+  490 -- 409;
+  1093 -- 544;
+  517 -- 490;
+  640 -- 490;
+  641 -- 495;
+  642 -- 495;
+  643 -- 495;
+  513 -- 176;
+  513 -- 178;
+  645 -- 513;
+  513 -- 59;
+  904 -- 513;
+  665 -- 513;
+  521 -- 513;
+  513 -- 77;
+  986 -- 513;
+  513 -- 213;
+  1022 -- 532;
+  755 -- 644;
+  451 -- 266;
+  521 -- 451;
+  1022 -- 645;
+  1104 -- 646;
+  699 -- 589;
+  647 -- 490;
+  984 -- 610;
+  1093 -- 648;
+  649 -- 490;
+  978 -- 218;
+  1169 -- 218;
+  645 -- 307;
+  905 -- 570;
+  490 -- 252;
+  650 -- 497;
+  1093 -- 231;
+  932 -- 231;
+  1134 -- 144;
+  900 -- 651;
+  1170 -- 652;
+  1171 -- 325;
+  904 -- 131;
+  743 -- 0;
+  1013 -- 74;
+  653 -- 294;
+  726 -- 507;
+  1172 -- 306;
+  654 -- 224;
+  939 -- 570;
+  1139 -- 655;
+  1173 -- 507;
+  1174 -- 282;
+  1175 -- 199;
+  1176 -- 199;
+  743 -- 567;
+  1177 -- 656;
+  273 -- 181;
+  924 -- 0;
+  1178 -- 0;
+  924 -- 657;
+  900 -- 658;
+  794 -- 659;
+  263 -- 38;
+  452 -- 59;
+  1179 -- 512;
+  1180 -- 660;
+  900 -- 661;
+  1181 -- 116;
+  1182 -- 8;
+  1183 -- 662;
+  1184 -- 663;
+  1172 -- 323;
+  664 -- 323;
+  665 -- 665;
+  323 -- 37;
+  666 -- 323;
+  1185 -- 667;
+  668 -- 668;
+  566 -- 76;
+  669 -- 323;
+  323 -- 323;
+  670 -- 323;
+  671 -- 323;
+  672 -- 323;
+  487 -- 323;
+  1186 -- 673;
+  935 -- 603;
+  674 -- 81;
+  645 -- 645;
+  1187 -- 255;
+  930 -- 675;
+  676 -- 86;
+  1188 -- 677;
+  368 -- 323;
+  323 -- 254;
+  678 -- 323;
+  679 -- 323;
+  525 -- 323;
+  680 -- 323;
+  681 -- 681;
+  325 -- 323;
+  1138 -- 682;
+  1189 -- 683;
+  1181 -- 684;
+  685 -- 323;
+  637 -- 59;
+  186 -- 47;
+  1146 -- 186;
+  722 -- 187;
+  686 -- 323;
+  734 -- 0;
+  1117 -- 470;
+  1190 -- 671;
+  687 -- 687;
+  1191 -- 548;
+  1192 -- 218;
+  688 -- 481;
+  689 -- 323;
+  690 -- 323;
+  948 -- 691;
+  323 -- 229;
+  692 -- 692;
+  693 -- 323;
+  1193 -- 694;
+  695 -- 695;
+  611 -- 291;
+  323 -- 251;
+  1194 -- 696;
+  1195 -- 218;
+  1196 -- 515;
+  697 -- 288;
+  1117 -- 698;
+  699 -- 699;
+  700 -- 608;
+  1197 -- 701;
+  637 -- 368;
+  1059 -- 702;
+  733 -- 703;
+  1198 -- 704;
+  1199 -- 705;
+  513 -- 295;
+  706 -- 706;
+  1200 -- 416;
+  1201 -- 707;
+  708 -- 127;
+  693 -- 87;
+  1202 -- 246;
+  1203 -- 180;
+  462 -- 144;
+  1204 -- 709;
+  1205 -- 484;
+  710 -- 273;
+  1206 -- 84;
+  717 -- 711;
+  758 -- 547;
+  1207 -- 712;
+  735 -- 467;
+  1124 -- 713;
+  1158 -- 714;
+  1208 -- 79;
+  1209 -- 715;
+  1210 -- 716;
+  1211 -- 70;
+  1212 -- 717;
+  718 -- 323;
+  1213 -- 474;
+  1194 -- 719;
+  739 -- 720;
+  721 -- 323;
+  722 -- 323;
+  261 -- 91;
+  723 -- 37;
+  1214 -- 306;
+  1215 -- 724;
+  451 -- 323;
+  616 -- 533;
+  1137 -- 37;
+  1137 -- 323;
+  947 -- 218;
+  1059 -- 588;
+  1216 -- 299;
+  725 -- 323;
+  1121 -- 119;
+  1173 -- 726;
+  530 -- 513;
+  451 -- 295;
+  757 -- 727;
+  1164 -- 728;
+  706 -- 451;
+  729 -- 323;
+  1217 -- 730;
+  731 -- 695;
+  1168 -- 332;
+  872 -- 732;
+  733 -- 733;
+  734 -- 734;
+  735 -- 735;
+  1059 -- 144;
+  736 -- 648;
+  1058 -- 589;
+  1057 -- 395;
+  737 -- 680;
+  936 -- 738;
+  1117 -- 739;
+  740 -- 682;
+  1218 -- 249;
+  1166 -- 741;
+  1194 -- 742;
+  743 -- 743;
+  1061 -- 744;
+  745 -- 311;
+  746 -- 51;
+  908 -- 747;
+  323 -- 263;
+  1219 -- 748;
+  749 -- 490;
+  1220 -- 265;
+  750 -- 389;
+  932 -- 641;
+  922 -- 751;
+  752 -- 752;
+  993 -- 753;
+  1221 -- 515;
+  999 -- 754;
+  887 -- 589;
+  1222 -- 755;
+  756 -- 733;
+  757 -- 757;
+  1035 -- 758;
+  1223 -- 759;
+  760 -- 760;
+  1146 -- 59;
+  761 -- 145;
+  681 -- 451;
+  1224 -- 762;
+  752 -- 323;
+  1225 -- 763;
+  870 -- 764;
+  754 -- 106;
+  756 -- 89;
+  1226 -- 765;
+  1227 -- 766;
+  1200 -- 767;
+  1228 -- 747;
+  299 -- 95;
+  1019 -- 208;
+  1005 -- 768;
+  769 -- 323;
+  770 -- 323;
+  430 -- 323;
+  323 -- 163;
+  757 -- 61;
+  771 -- 433;
+  772 -- 772;
+  1229 -- 162;
+  451 -- 47;
+  1230 -- 68;
+  1134 -- 773;
+  774 -- 774;
+  1120 -- 218;
+  997 -- 775;
+  990 -- 266;
+  1059 -- 773;
+  1231 -- 776;
+  1232 -- 65;
+  701 -- 701;
+  1233 -- 337;
+  1234 -- 579;
+  777 -- 306;
+  451 -- 132;
+  778 -- 137;
+  775 -- 668;
+  614 -- 137;
+  1100 -- 380;
+  1235 -- 765;
+  1100 -- 779;
+  122 -- 0;
+  1100 -- 281;
+  668 -- 406;
+  745 -- 474;
+  1236 -- 482;
+  1100 -- 49;
+  137 -- 23;
+  281 -- 38;
+  780 -- 780;
+  1237 -- 781;
+  923 -- 141;
+  923 -- 409;
+  1066 -- 131;
+  922 -- 633;
+  930 -- 84;
+  352 -- 352;
+  1238 -- 544;
+  923 -- 517;
+  922 -- 578;
+  923 -- 782;
+  665 -- 272;
+  930 -- 783;
+  784 -- 443;
+  785 -- 785;
+  76 -- 55;
+  409 -- 38;
+  601 -- 38;
+  152 -- 141;
+  476 -- 38;
+  1100 -- 502;
+  1100 -- 482;
+  1100 -- 275;
+  1100 -- 221;
+  1103 -- 37;
+  1100 -- 488;
+  923 -- 476;
+  77 -- 19;
+  984 -- 786;
+  787 -- 787;
+  1100 -- 509;
+  1100 -- 493;
+  1100 -- 201;
+  1132 -- 378;
+  371 -- 371;
+  286 -- 286;
+  788 -- 573;
+  788 -- 788;
+  691 -- 306;
+  311 -- 254;
+  1239 -- 788;
+  789 -- 789;
+  790 -- 790;
+  1240 -- 374;
+  224 -- 0;
+  224 -- 190;
+  224 -- 140;
+  224 -- 55;
+  224 -- 216;
+  369 -- 295;
+  337 -- 224;
+  268 -- 224;
+  791 -- 791;
+  792 -- 224;
+  504 -- 224;
+  793 -- 793;
+  923 -- 794;
+  795 -- 352;
+  923 -- 796;
+  990 -- 797;
+  139 -- 108;
+  941 -- 543;
+  510 -- 298;
+  798 -- 798;
+  346 -- 294;
+  799 -- 294;
+  1241 -- 800;
+  801 -- 294;
+  932 -- 318;
+  923 -- 468;
+  375 -- 181;
+  1242 -- 802;
+  803 -- 653;
+  923 -- 804;
+  1078 -- 805;
+  1243 -- 57;
+  153 -- 141;
+  806 -- 294;
+  1093 -- 249;
+  807 -- 294;
+  1010 -- 113;
+  1198 -- 808;
+  1198 -- 762;
+  1198 -- 809;
+  1198 -- 810;
+  1198 -- 811;
+  1198 -- 812;
+  1198 -- 15;
+  1198 -- 813;
+  1198 -- 814;
+  1198 -- 815;
+  69 -- 16;
+  1198 -- 816;
+  1198 -- 817;
+  1198 -- 511;
+  1198 -- 818;
+  1198 -- 819;
+  1198 -- 820;
+  1198 -- 821;
+  1198 -- 822;
+  1198 -- 823;
+  224 -- 27;
+  690 -- 690;
+  824 -- 824;
+  825 -- 224;
+  697 -- 77;
+  939 -- 272;
+  1153 -- 826;
+  1153 -- 827;
+  923 -- 828;
+  932 -- 40;
+  449 -- 113;
+  923 -- 201;
+  1045 -- 829;
+  661 -- 151;
+  510 -- 0;
+  521 -- 121;
+  1056 -- 830;
+  1244 -- 680;
+  923 -- 514;
+  831 -- 177;
+  923 -- 647;
+  923 -- 375;
+  923 -- 801;
+  665 -- 222;
+  410 -- 59;
+  936 -- 560;
+  832 -- 832;
+  722 -- 722;
+  833 -- 833;
+  834 -- 834;
+  835 -- 835;
+  923 -- 246;
+  207 -- 178;
+  532 -- 440;
+  1245 -- 152;
+  156 -- 141;
+  1066 -- 215;
+  421 -- 30;
+  1246 -- 836;
+  585 -- 172;
+  767 -- 19;
+  406 -- 389;
+  614 -- 108;
+  1247 -- 837;
+  1248 -- 109;
+  735 -- 108;
+  693 -- 338;
+  838 -- 838;
+  268 -- 266;
+  839 -- 839;
+  840 -- 840;
+  841 -- 841;
+  842 -- 521;
+  843 -- 843;
+  844 -- 844;
+  845 -- 845;
+  1153 -- 440;
+  956 -- 184;
+  1172 -- 846;
+  1068 -- 830;
+  661 -- 614;
+  1012 -- 710;
+  1135 -- 144;
+  363 -- 111;
+  603 -- 364;
+  1172 -- 74;
+  847 -- 294;
+  923 -- 649;
+  923 -- 263;
+  923 -- 252;
+  1212 -- 2;
+  923 -- 221;
+  923 -- 848;
+  152 -- 38;
+  1212 -- 711;
+  849 -- 181;
+  850 -- 176;
+  923 -- 601;
+  201 -- 38;
+  1134 -- 0;
+  549 -- 233;
+  312 -- 0;
+  1074 -- 851;
+  1132 -- 27;
+  923 -- 49;
+  923 -- 488;
+  651 -- 181;
+  930 -- 852;
+  401 -- 59;
+  326 -- 77;
+  923 -- 853;
+  394 -- 59;
+  923 -- 854;
+  164 -- 123;
+  947 -- 183;
+  1100 -- 600;
+  1249 -- 850;
+  1250 -- 101;
+  95 -- 59;
+  923 -- 661;
+  97 -- 59;
+  922 -- 97;
+  827 -- 141;
+  57 -- 16;
+  1127 -- 855;
+  1251 -- 856;
+  1127 -- 641;
+  827 -- 137;
+  1127 -- 857;
+  956 -- 830;
+  939 -- 130;
+  1252 -- 792;
+  695 -- 222;
+  858 -- 497;
+  859 -- 421;
+  1253 -- 487;
+  1254 -- 860;
+  1009 -- 861;
+  1255 -- 862;
+  1009 -- 863;
+  1084 -- 864;
+  661 -- 440;
+  661 -- 152;
+  923 -- 30;
+  923 -- 865;
+  932 -- 394;
+  923 -- 194;
+  932 -- 507;
+  922 -- 171;
+  923 -- 380;
+  1074 -- 614;
+  1245 -- 614;
+  1137 -- 670;
+  1137 -- 866;
+  1256 -- 867;
+  647 -- 294;
+  868 -- 868;
+  1257 -- 869;
+  870 -- 870;
+  1100 -- 57;
+  1153 -- 53;
+  871 -- 871;
+  982 -- 132;
+  677 -- 641;
+  909 -- 130;
+  992 -- 830;
+  1006 -- 872;
+  1258 -- 111;
+  873 -- 873;
+  874 -- 134;
+  986 -- 0;
+  904 -- 130;
+  224 -- 130;
+  989 -- 875;
+  1009 -- 876;
+  877 -- 877;
+  1259 -- 878;
+  848 -- 38;
+  937 -- 879;
+  404 -- 59;
+  1245 -- 880;
+  923 -- 881;
+  1212 -- 101;
+  1260 -- 882;
+  1247 -- 883;
+  633 -- 481;
+  1261 -- 53;
+  475 -- 409;
+  477 -- 110;
+  1050 -- 49;
+  514 -- 38;
+  1009 -- 826;
+  884 -- 452;
+  1152 -- 108;
+  1262 -- 542;
+  621 -- 241;
+  1152 -- 633;
+  885 -- 467;
+  1263 -- 886;
+  187 -- 131;
+  521 -- 130;
+  1062 -- 634;
+  326 -- 295;
+  1264 -- 246;
+  521 -- 123;
+  487 -- 315;
+  502 -- 196;
+  610 -- 59;
+  887 -- 777;
+  1265 -- 888;
+  397 -- 121;
+  266 -- 102;
+  1009 -- 889;
+  652 -- 652;
+  472 -- 160;
+  932 -- 478;
+  1266 -- 516;
+  1027 -- 237;
+  1009 -- 890;
+  512 -- 21;
+  1267 -- 512;
+  294 -- 221;
+  1120 -- 0;
+  944 -- 541;
+  942 -- 512;
+  1268 -- 512;
+  1269 -- 512;
+  695 -- 124;
+  1270 -- 518;
+  421 -- 409;
+  909 -- 139;
+  891 -- 891;
+  892 -- 137;
+  900 -- 647;
+  513 -- 180;
+  900 -- 375;
+  1271 -- 478;
+  490 -- 320;
+  988 -- 0;
+  570 -- 172;
+  952 -- 893;
+  726 -- 695;
+  733 -- 139;
+  972 -- 139;
+  139 -- 69;
+  1168 -- 374;
+  172 -- 139;
+  139 -- 77;
+  1153 -- 139;
+  894 -- 695;
+  394 -- 47;
+  447 -- 0;
+  895 -- 490;
+  881 -- 490;
+  490 -- 468;
+  1093 -- 230;
+  896 -- 490;
+  1104 -- 570;
+  490 -- 108;
+  981 -- 272;
+  1126 -- 897;
+  898 -- 490;
+  973 -- 512;
+  1272 -- 899;
+  1273 -- 512;
+  900 -- 596;
+  900 -- 900;
+  1274 -- 154;
+  449 -- 0;
+  655 -- 59;
+  1275 -- 901;
+  743 -- 192;
+  1098 -- 323;
+  602 -- 308;
+  987 -- 74;
+  1019 -- 513;
+  743 -- 504;
+  1093 -- 92;
+  902 -- 900;
+  900 -- 796;
+  903 -- 269;
+  181 -- 108;
+  904 -- 904;
+  451 -- 397;
+  451 -- 444;
+  1276 -- 139;
+  294 -- 246;
+  451 -- 176;
+  1120 -- 222;
+  585 -- 190;
+  1117 -- 512;
+  451 -- 43;
+  139 -- 43;
+  139 -- 137;
+  911 -- 139;
+  1074 -- 139;
+  1277 -- 512;
+  1166 -- 512;
+  451 -- 134;
+}

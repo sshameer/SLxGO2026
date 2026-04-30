@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg contentScriptType="text/ecmascript" width="1811.4211"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-921.535095 -930.391357 1811.421143 1852.232178"
+     height="1852.2322" preserveAspectRatio="xMidYMid meet"
+     xmlns="http://www.w3.org/2000/svg" version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="2.0"
+              d="M 108.325264,727.658630 C -58.871330,603.790039 -123.863274,167.192261 0.005351,-0.004330"
+              class="0 28" stroke-opacity="1.0" stroke="#ff6aab"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 25.312151,434.289246 C 76.410927,418.399719 176.893341,471.213623 192.782852,522.312378"
+              class="1 6" stroke-opacity="1.0" stroke="#4ccf00"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 25.312151,434.289246 C -27.956371,436.507690 -111.186806,359.932556 -113.405251,306.664063"
+              class="1 26" stroke-opacity="1.0" stroke="#26d57f"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 281.750793,-309.710510 C 276.499603,-363.642609 349.520966,-452.417480 403.453064,-457.668671"
+              class="2 14" stroke-opacity="1.0" stroke="#7f720d"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 281.750793,-309.710510 C 287.342926,-191.420181 118.295677,-5.596474 0.005351,-0.004330"
+              class="2 28" stroke-opacity="1.0" stroke="#7f6a5b"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 17.174646,-724.145569 C 58.330936,-779.882935 203.671417,-801.754578 259.408783,-760.598267"
+              class="3 16" stroke-opacity="1.0" stroke="#c0c0c0"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 17.174646,-724.145569 C 50.450069,-671.302368 21.098398,-542.124451 -31.744808,-508.848999"
+              class="3 29" stroke-opacity="1.0" stroke="#c0c0c0"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 17.174646,-724.145569 C -32.900986,-756.568237 -59.380386,-880.315735 -26.957697,-930.391357"
+              class="3 37" stroke-opacity="1.0" stroke="#a19d7d"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -140.727478,737.539063 C -92.893021,685.752441 56.538631,679.824158 108.325264,727.658630"
+              class="4 0" stroke-opacity="1.0" stroke="#df95b5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -140.727478,737.539063 C -189.964493,767.524658 -308.798431,738.647583 -338.784027,689.410522"
+              class="4 31" stroke-opacity="1.0" stroke="#86c760"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -347.949127,-403.193787 C -339.114746,-540.408936 -120.040466,-732.979980 17.174646,-724.145569"
+              class="5 3" stroke-opacity="1.0" stroke="#df918f"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -347.949127,-403.193787 C -206.591003,-226.285599 -259.916138,251.113876 -436.824310,392.471985"
+              class="5 20" stroke-opacity="1.0" stroke="#ff6684"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -347.949127,-403.193787 C -293.803528,-361.379486 -275.306519,-217.439621 -317.120819,-163.293991"
+              class="5 27" stroke-opacity="1.0" stroke="#7f6734"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -347.949127,-403.193787 C -197.720337,-392.146790 11.052338,-150.233124 0.005351,-0.004330"
+              class="5 28" stroke-opacity="1.0" stroke="#ff6684"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -347.949127,-403.193787 C -346.571472,-311.303192 -482.340912,-171.400848 -574.231506,-170.023209"
+              class="5 30" stroke-opacity="1.0" stroke="#df918f"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 192.782852,522.312378 C 216.960571,580.273193 166.286041,703.480896 108.325264,727.658630"
+              class="6 0" stroke-opacity="1.0" stroke="#a59c55"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 624.948364,256.940948 C 642.996277,311.763428 587.834412,421.069000 533.011963,439.116943"
+              class="7 8" stroke-opacity="1.0" stroke="#cc8fff"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 624.948364,256.940948 C 575.430176,282.430298 462.918945,246.387115 437.429596,196.868973"
+              class="7 23" stroke-opacity="1.0" stroke="#cc8fff"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 533.011963,439.116943 C 505.782959,581.762634 250.970947,754.887695 108.325264,727.658630"
+              class="8 0" stroke-opacity="1.0" stroke="#cc85d5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 533.011963,439.116943 C 465.445923,409.783844 408.096497,264.435059 437.429596,196.868973"
+              class="8 23" stroke-opacity="1.0" stroke="#9aa0ff"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 533.011963,439.116943 C 592.355225,430.120331 694.864929,505.640259 703.861511,564.983521"
+              class="8 32" stroke-opacity="1.0" stroke="#adb0df"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -492.978546,782.272949 C -480.712128,732.861511 -388.195404,677.144104 -338.784027,689.410522"
+              class="9 31" stroke-opacity="1.0" stroke="#4ccf00"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -390.821320,-648.884705 C -417.679688,-689.324341 -397.307678,-790.271362 -356.868042,-817.129700"
+              class="10 33" stroke-opacity="1.0" stroke="#00dcff"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -898.424316,61.247303 C -869.033813,99.882072 -882.900330,201.919922 -921.535095,231.310364"
+              class="11 34" stroke-opacity="1.0" stroke="#006bfa"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 291.689911,795.510742 C 241.446564,818.613220 131.427780,777.901978 108.325264,727.658630"
+              class="12 0" stroke-opacity="1.0" stroke="#ff6aab"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -134.982178,-174.203613 C -73.144821,-166.361267 7.847698,-61.841690 0.005351,-0.004330"
+              class="13 28" stroke-opacity="1.0" stroke="#ff715d"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 403.453064,-457.668671 C 367.413086,-497.966156 373.799408,-612.472412 414.096893,-648.512390"
+              class="14 35" stroke-opacity="1.0" stroke="#df9c67"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 86.939842,921.840820 C 52.380489,878.727295 65.211746,762.217957 108.325264,727.658630"
+              class="15 0" stroke-opacity="1.0" stroke="#c07273"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 259.408783,-760.598267 C 312.763580,-769.118713 405.576447,-701.867188 414.096893,-648.512390"
+              class="16 35" stroke-opacity="1.0" stroke="#c0c0c0"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 219.622818,83.715492 C 158.955353,110.895020 27.184883,60.663132 0.005351,-0.004330"
+              class="17 28" stroke-opacity="1.0" stroke="#ff6aab"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -718.167236,-644.354919 C -707.726685,-595.742859 -764.983948,-507.163940 -813.596008,-496.723419"
+              class="18 36" stroke-opacity="1.0" stroke="#a96cb4"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -894.460449,-340.610321 C -909.510132,-388.005829 -860.991516,-481.673676 -813.596008,-496.723419"
+              class="19 36" stroke-opacity="1.0" stroke="#a96cb4"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -436.824310,392.471985 C -260.757050,350.479370 66.332672,551.591370 108.325264,727.658630"
+              class="20 0" stroke-opacity="1.0" stroke="#ff6aab"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -436.824310,392.471985 C -357.828552,432.251617 -299.004395,610.414795 -338.784027,689.410522"
+              class="20 31" stroke-opacity="1.0" stroke="#a59c55"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -436.824310,392.471985 C -467.062866,449.418091 -597.839844,489.479309 -654.785950,459.240753"
+              class="20 38" stroke-opacity="1.0" stroke="#ff6aab"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -436.824310,392.471985 C -497.980957,376.459930 -565.697815,260.706909 -549.685730,199.550278"
+              class="20 39" stroke-opacity="1.0" stroke="#ff6aab"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -187.298767,112.353889 C -172.309601,52.421425 -59.927116,-14.993509 0.005351,-0.004330"
+              class="21 28" stroke-opacity="1.0" stroke="#ff715d"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 50.328640,-229.171051 C 86.097328,-173.273056 55.903358,-35.773018 0.005351,-0.004330"
+              class="22 28" stroke-opacity="1.0" stroke="#ff6aab"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 437.429596,196.868973 C 310.570099,244.979156 48.115536,126.855179 0.005351,-0.004330"
+              class="23 28" stroke-opacity="1.0" stroke="#cc85d5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 71.341751,207.119843 C 15.649635,179.962280 -27.152203,55.687786 0.005351,-0.004330"
+              class="24 28" stroke-opacity="1.0" stroke="#c07273"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 202.664795,-106.100891 C 183.352219,-44.349689 61.756550,19.308247 0.005351,-0.004330"
+              class="25 28" stroke-opacity="1.0" stroke="#df95b5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -113.405251,306.664063 C -152.056808,222.648254 -84.010452,38.647232 0.005351,-0.004330"
+              class="26 28" stroke-opacity="1.0" stroke="#7fa3d5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M -317.120819,-163.293991 C -221.037659,-194.061295 -30.761951,-96.087494 0.005351,-0.004330"
+              class="27 28" stroke-opacity="1.0" stroke="#7f6a5b"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 0.005351,-0.004330 C -108.113609,-95.423233 -127.163704,-400.730042 -31.744808,-508.848999"
+              class="28 29" stroke-opacity="1.0" stroke="#df95b5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 0.005351,-0.004330 C -148.845795,80.839264 -493.387909,-21.172066 -574.231506,-170.023209"
+              class="28 30" stroke-opacity="1.0" stroke="#df95b5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 0.005351,-0.004330 C 81.547348,-134.846573 406.123749,-214.796936 540.966003,-133.254944"
+              class="28 40" stroke-opacity="1.0" stroke="#df95b5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 0.005351,-0.004330 C 45.799149,-263.698700 510.031403,-590.549561 773.725769,-544.755737"
+              class="28 41" stroke-opacity="1.0" stroke="#e88855"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 0.005351,-0.004330 C 182.502274,-173.459717 716.430664,-159.897430 889.886047,22.599482"
+              class="28 42" stroke-opacity="1.0" stroke="#cc85d5"/>
+        <path fill="none" stroke-width="2.0"
+              d="M 0.005351,-0.004330 C 110.070740,-212.133057 593.361938,-365.228088 805.490662,-255.162689"
+              class="28 43" stroke-opacity="1.0" stroke="#e88855"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke-linecap="round" font-size="36" x="108.325264" y="734.0307"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="0" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            IKI3
+        </text>
+        <text stroke-linecap="round" font-size="36" x="25.312151" y="440.66132"
+              fill="#4ccf00" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="1" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            NOP1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="281.7508" y="-303.33844"
+              fill="#006b0b" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="2" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            SRM1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="17.174646" y="-717.8614"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="3" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            ARP2
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-140.72748" y="743.7324"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="4" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            BRE1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-347.94913"
+              y="-396.82172" fill="#ff635e" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="5" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            SNT1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="192.78285" y="528.68445"
+              fill="#4ccf00" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="6" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            NOP56
+        </text>
+        <text stroke-linecap="round" font-size="36" x="624.94836" y="263.1343"
+              fill="#ff7fff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="7" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            RRI1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="533.01196" y="445.489"
+              fill="#9aa0ff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="8" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            KRS1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-492.97855" y="788.645"
+              fill="#4ccf00" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="9" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            SKI6
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-390.82132"
+              y="-642.60345" fill="#00dcff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="10" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            PRP45
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-898.4243" y="67.44066"
+              fill="#006bfa" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="11" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            YEF1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="291.6899" y="801.8828"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="12" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            TOM1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-134.98218"
+              y="-167.83154" fill="#ff790f" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="13" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            NIC96
+        </text>
+        <text stroke-linecap="round" font-size="36" x="403.45306" y="-451.2966"
+              fill="#ff790f" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="14" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            CRM1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="86.93984" y="928.2129"
+              fill="#827b3b" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="15" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            SSC1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="259.40878" y="-754.2262"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="16" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            ARC18
+        </text>
+        <text stroke-linecap="round" font-size="36" x="219.62282" y="90.08756"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="17" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            SPT6
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-718.16724"
+              y="-637.98285" fill="#545a6a" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="18" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            RPN6
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-894.46045"
+              y="-334.32907" fill="#545a6a" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="19" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            RPN5
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-436.8243" y="398.84406"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="20" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            GLN3
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-187.29877" y="118.63807"
+              fill="#ff790f" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="21" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            TIM22
+        </text>
+        <text stroke-linecap="round" font-size="36" x="50.32864" y="-222.79898"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="22" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            CDC39
+        </text>
+        <text stroke-linecap="round" font-size="36" x="437.4296" y="203.24104"
+              fill="#9aa0ff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="23" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            TIF35
+        </text>
+        <text stroke-linecap="round" font-size="36" x="71.34175" y="213.49191"
+              fill="#827b3b" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="24" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            CCT2
+        </text>
+        <text stroke-linecap="round" font-size="36" x="202.6648" y="-99.81671"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="25" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            RPF2
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-113.40525" y="313.03613"
+              fill="#00dcff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="26" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            PRP16
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-317.12082"
+              y="-156.92192" fill="#006b0b" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="27" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            YCS4
+        </text>
+        <text stroke-linecap="round" font-size="36" x="0.0053506126" y="6.36774"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="28" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            CDC73
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-31.744808"
+              y="-502.47693" fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="29" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            ARC35
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-574.2315" y="-163.65114"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="30" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            RPC34
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-338.78403" y="695.7826"
+              fill="#4ccf00" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="31" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            RRP6
+        </text>
+        <text stroke-linecap="round" font-size="36" x="703.8615" y="571.3556"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="32" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            TRM9
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-356.86804" y="-810.7576"
+              fill="#00dcff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="33" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            CLF1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-921.5351" y="237.59161"
+              fill="#006bfa" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="34" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            UTR1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="414.0969" y="-642.1403"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="35" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            NIP100
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-813.596" y="-490.35135"
+              fill="#ff7fff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="36" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            PUP2
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-26.957697" y="-924.0193"
+              fill="#827b3b" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="37" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            HSP60
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-654.78595" y="465.61282"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="38" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            DAL80
+        </text>
+        <text stroke-linecap="round" font-size="36" x="-549.6857" y="205.92235"
+              fill="#ff6aab" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="39" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            GAT1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="540.966" y="-126.88287"
+              fill="#c0c0c0" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="40" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            FCP1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="773.72577" y="-538.5624"
+              fill="#d2a700" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="41" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            BRX1
+        </text>
+        <text stroke-linecap="round" font-size="36" x="889.88605" y="28.971552"
+              fill="#9aa0ff" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="42" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            GLN4
+        </text>
+        <text stroke-linecap="round" font-size="36" x="805.49066" y="-248.79062"
+              fill="#d2a700" stroke-linejoin="round"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="43" stroke="#ffffff"
+              stroke-opacity="1.0" stroke-width="11.25px">
+            RRS1
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="36" x="108.325264" y="734.0307" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="0">
+            IKI3
+        </text>
+        <text font-size="36" x="25.312151" y="440.66132" fill="#4ccf00"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="1">
+            NOP1
+        </text>
+        <text font-size="36" x="281.7508" y="-303.33844" fill="#006b0b"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="2">
+            SRM1
+        </text>
+        <text font-size="36" x="17.174646" y="-717.8614" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="3">
+            ARP2
+        </text>
+        <text font-size="36" x="-140.72748" y="743.7324" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="4">
+            BRE1
+        </text>
+        <text font-size="36" x="-347.94913" y="-396.82172" fill="#ff635e"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="5">
+            SNT1
+        </text>
+        <text font-size="36" x="192.78285" y="528.68445" fill="#4ccf00"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="6">
+            NOP56
+        </text>
+        <text font-size="36" x="624.94836" y="263.1343" fill="#ff7fff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="7">
+            RRI1
+        </text>
+        <text font-size="36" x="533.01196" y="445.489" fill="#9aa0ff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="8">
+            KRS1
+        </text>
+        <text font-size="36" x="-492.97855" y="788.645" fill="#4ccf00"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="9">
+            SKI6
+        </text>
+        <text font-size="36" x="-390.82132" y="-642.60345" fill="#00dcff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="10">
+            PRP45
+        </text>
+        <text font-size="36" x="-898.4243" y="67.44066" fill="#006bfa"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="11">
+            YEF1
+        </text>
+        <text font-size="36" x="291.6899" y="801.8828" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="12">
+            TOM1
+        </text>
+        <text font-size="36" x="-134.98218" y="-167.83154" fill="#ff790f"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="13">
+            NIC96
+        </text>
+        <text font-size="36" x="403.45306" y="-451.2966" fill="#ff790f"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="14">
+            CRM1
+        </text>
+        <text font-size="36" x="86.93984" y="928.2129" fill="#827b3b"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="15">
+            SSC1
+        </text>
+        <text font-size="36" x="259.40878" y="-754.2262" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="16">
+            ARC18
+        </text>
+        <text font-size="36" x="219.62282" y="90.08756" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="17">
+            SPT6
+        </text>
+        <text font-size="36" x="-718.16724" y="-637.98285" fill="#545a6a"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="18">
+            RPN6
+        </text>
+        <text font-size="36" x="-894.46045" y="-334.32907" fill="#545a6a"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="19">
+            RPN5
+        </text>
+        <text font-size="36" x="-436.8243" y="398.84406" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="20">
+            GLN3
+        </text>
+        <text font-size="36" x="-187.29877" y="118.63807" fill="#ff790f"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="21">
+            TIM22
+        </text>
+        <text font-size="36" x="50.32864" y="-222.79898" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="22">
+            CDC39
+        </text>
+        <text font-size="36" x="437.4296" y="203.24104" fill="#9aa0ff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="23">
+            TIF35
+        </text>
+        <text font-size="36" x="71.34175" y="213.49191" fill="#827b3b"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="24">
+            CCT2
+        </text>
+        <text font-size="36" x="202.6648" y="-99.81671" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="25">
+            RPF2
+        </text>
+        <text font-size="36" x="-113.40525" y="313.03613" fill="#00dcff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="26">
+            PRP16
+        </text>
+        <text font-size="36" x="-317.12082" y="-156.92192" fill="#006b0b"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="27">
+            YCS4
+        </text>
+        <text font-size="36" x="0.0053506126" y="6.36774" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="28">
+            CDC73
+        </text>
+        <text font-size="36" x="-31.744808" y="-502.47693" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="29">
+            ARC35
+        </text>
+        <text font-size="36" x="-574.2315" y="-163.65114" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="30">
+            RPC34
+        </text>
+        <text font-size="36" x="-338.78403" y="695.7826" fill="#4ccf00"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="31">
+            RRP6
+        </text>
+        <text font-size="36" x="703.8615" y="571.3556" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="32">
+            TRM9
+        </text>
+        <text font-size="36" x="-356.86804" y="-810.7576" fill="#00dcff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="33">
+            CLF1
+        </text>
+        <text font-size="36" x="-921.5351" y="237.59161" fill="#006bfa"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="34">
+            UTR1
+        </text>
+        <text font-size="36" x="414.0969" y="-642.1403" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="35">
+            NIP100
+        </text>
+        <text font-size="36" x="-813.596" y="-490.35135" fill="#ff7fff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="36">
+            PUP2
+        </text>
+        <text font-size="36" x="-26.957697" y="-924.0193" fill="#827b3b"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="37">
+            HSP60
+        </text>
+        <text font-size="36" x="-654.78595" y="465.61282" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="38">
+            DAL80
+        </text>
+        <text font-size="36" x="-549.6857" y="205.92235" fill="#ff6aab"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="39">
+            GAT1
+        </text>
+        <text font-size="36" x="540.966" y="-126.88287" fill="#c0c0c0"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="40">
+            FCP1
+        </text>
+        <text font-size="36" x="773.72577" y="-538.5624" fill="#d2a700"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="41">
+            BRX1
+        </text>
+        <text font-size="36" x="889.88605" y="28.971552" fill="#9aa0ff"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="42">
+            GLN4
+        </text>
+        <text font-size="36" x="805.49066" y="-248.79062" fill="#d2a700"
+              style="text-anchor: middle; dominant-baseline: central;"
+              font-family="Liberation Sans" class="43">
+            RRS1
+        </text>
+    </g>
+</svg>
