@@ -34,7 +34,9 @@ For further details regarding the work, please contact:
 
 ## Repository Structure
 
-Each folder in this repository corresponds to a specific section of the results described in the SLxGO study.
+The Directional Pipeline folder contains the main pipeline of this study, which holds all the code for the benchmarking, SLant comparison, cell line embeddings, general and cell line specific prediction.
+the subfolders such as Biobert, Neural network, Shap reports to the corresponding subsections in this article
+
 
 * Most raw data files are included directly in this repository.
 * Any missing datasets will be made available via **Zenodo** (link to be added).
