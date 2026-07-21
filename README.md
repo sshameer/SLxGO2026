@@ -90,13 +90,3 @@ Unless otherwise specified within individual scripts, the following software ver
 | joblib | 1.2.0 |
 | PyTorch | 2.5.1 |
 
----
-
-## Reproducibility
-
-To reproduce the analyses:
-
-1. Clone this repository.
-2. Install the required dependencies listed above.
-3. Download any additional datasets from Zenodo (if applicable).
-4. Follow the instructions provided within the relevant project directories.
