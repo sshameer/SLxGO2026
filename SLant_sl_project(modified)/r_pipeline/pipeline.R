@@ -31,6 +31,6 @@ print('Completed feature processing')
 
 source('')
 
-source('./analysis/analysis.R')
+source('./analysis/analysis_new.R')
 print('Completed analysis')
 
