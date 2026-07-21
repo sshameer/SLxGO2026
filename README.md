@@ -53,14 +53,15 @@ The **Directional_pipeline** directory contains the primary workflow used in thi
 - Benchmarking experiments
 - Comparison with SLant
 - Cell-line embedding generation
-- General synthetic lethality prediction
-- Cell-line-specific synthetic lethality prediction
+- General synthetic lethality prediction using SLxGO
+- Cell-line-specific synthetic lethality prediction using SLxGO+
 
 Additional directories correspond to specific components described in the manuscript:
 
 - **BioBERT** – Literature-based feature generation and text mining of GO terms
-- **Neural_network** – Neural network model for synthetic network feature generation
-- **SHAP_reports** – Model explainability and feature interpretation analyses
+- **ANN_for_network_approximation** – Neural network model for synthetic network feature generation
+- **SHAP samples** – Model explainability and feature interpretation analyses od SLxGO
+- **SLant_sl_project(modified)** - SLant PPI network
 
 Unless otherwise specified, each directory contains the scripts and resources required to reproduce the corresponding analyses presented in the manuscript.
 
