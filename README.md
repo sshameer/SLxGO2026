@@ -1,6 +1,6 @@
-# SLxGO: Synthetic Lethality Prediction Algorithm
+# SLxGO: Synthetic Lethality prediction via Gene Ontology
 
-SLxGO is a computational framework for predicting **synthetic lethal (SL) gene interactions**. This repository contains the source code, datasets, and analysis pipelines accompanying our manuscript.
+SLxGO is a computational framework for predicting **synthetic lethal (SL) interactions**. This repository contains the source code, datasets, and analysis pipelines accompanying our manuscript.
 
 🌐 **SLxGO Web Server:** *[https://databases.iisertvm.ac.in/sligo/]*
 
