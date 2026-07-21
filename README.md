@@ -73,7 +73,7 @@ Most datasets required to reproduce the analyses are included in this repository
 
 Additional datasets that exceed GitHub's file size limitations are available through **Zenodo**.
 
-**Zenodo:** *[Add Zenodo link]*
+**Zenodo:** *[https://doi.org/10.5281/zenodo.19915131]*
 
 ---
 
